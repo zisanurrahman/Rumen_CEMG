@@ -1,0 +1,17 @@
+# config.yaml: same variables as config.sh, for workflow managers. Values are placeholders.
+PROJECT_DIR: /path/to/rumen_cemg_project
+READS_DIR: /path/to/reads
+WORK_DIR: /path/to/scratch
+DB_DIR: /path/to/databases
+TOOLS_DIR: /path/to/tools
+CONTAINER_DIR: /path/to/containers
+ENV_DIR: /path/to/conda_envs
+CONDA_BASE: /path/to/miniforge
+FBA_VENV: /path/to/fba_venv
+MEDIUM_DIR: /path/to/rumen_cemg_project/medium
+ANNOT_DIR: /path/to/annotation_workdir
+ANALYSIS_DIR: /path/to/analysis_tables
+OUT_DIR: /path/to/analysis_tables/out
+BASE_DIR: /path/to/base
+HPC_LOGIN: your_ssh_host_alias
+THREADS: 32

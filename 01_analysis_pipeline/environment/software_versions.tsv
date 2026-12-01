@@ -1,0 +1,32 @@
+step	tool	version	database / release	evidence (log or environment record in the verification package)	run as
+02 host/plant removal	minimap2	2.28-r1209	bovine ARS-UCD2.0 GCF_002263795.3; plant_feed (download_plant_feed.sh)	03_host_plant_removal/logs/dehost_rf_dehost__*.err	module (StdEnv/2023)
+02 host/plant removal	samtools	1.18	-	03_host_plant_removal/scripts/02_rf_dehost.sh	module
+03 read-based	Kraken2	2.1.1	kraken2_public_rumen (built 2026-07-14); kraken2_custom (built 2026-06-24); PlusPFP 2026-02-26	04_kraken_public/db/VERSION.txt; 05_kraken_custom_pluspfp/db/VERSION_anderson.txt; kreport stderr	module
+03 read-based	MetaPhlAn	4.1.0	mpa_vJan25_CHOCOPhlAnSGB_202503	06_metaphlan/raw_profiles/*_metaphlan.txt header	metaphlan_4.1.0.sif
+04 assembly	SPAdes (metaSPAdes)	4.2.0	-	07_assembly/spades_run/*/spades.log	module spades/4.2.0
+04 binning	MetaBAT2	2.17	-	08_binning/binner_logs	metabat2_2.17.sif
+04 binning	MaxBin2	2.2.7	-	08_binning/binner_logs	maxbin2_2.2.7.sif
+04 binning	CONCOCT	1.1.0	-	08_binning/binner_logs	concoct_1.1.0.sif
+04 binning	DAS_Tool	1.1.7	-	08_binning/dastool/*/das_tool_DASTool.log	das_tool_1.1.7.sif
+04 quality	CheckM2	1.0.2	uniref100.KO.1.dmnd (CheckM2_database)	08_binning/checkm2/*checkm2.log; 12_quality_benchmark/checkm2/*.log	checkm2_1.0.2.sif
+04 dereplication	dRep	3.5.0	fastANI inside the container	09_dereplication/drep_combined/log/logger.log	drep_3.5.0.sif
+04 taxonomy	GTDB-Tk	2.7.1	R232 (skani 0.3.1)	10_taxonomy/gtdbtk_final/gtdbtk.log	gtdbtk_2.7.1.sif
+04 novelty	fastANI	version not printed (inside drep_3.5.0.sif)	Hungate1000 399, Anderson 2,809, MGnify 2,729, RUG 4,942	11_novelty/logs	drep_3.5.0.sif
+05 annotation	Bakta	1.10.4	DB v5.1 full	13_annotation/bakta/summary/*.txt	bakta_1.10.4.sif
+05 annotation	run_dbcan (dbCAN3)	5.2.8	dbCAN DB downloaded 2026-06-03 (dbCAN.hmm, dbCAN-sub.hmm, CAZy.dmnd); pyhmmer 0.12.0; DIAMOND 2.1.24	13_annotation/dbcan/lab_dbcan_versions.txt	conda env (env_cazyme)
+05 annotation	gapseq	2.1.0	-	13_annotation (as-run ann_setup.sh)	gapseq_2.1.0.sif
+05 annotation	DRAM	1.5.0	patched annotate_bins.py (05_functional_annotation/annotate_bins_dram150_patched.py)	13_annotation/dram/distill_logs	dram_1.5.0.sif
+05 annotation	HydDB classification	HydDB_all_MM2022.hmm + hyddb.dmnd	HMMER 3.3.2 and DIAMOND 2.1.24 in the env used (conda-meta); v15 Methods state HMMER 3.3.2	environment records collected for the verification package	conda env (env_mge)
+06 metabolic modelling	gapseq	2.1.0	gap-fill medium medium_anaerobic_v2.csv	14_gem_fba_gunc/gapseq_logs	gapseq_2.1.0.sif
+06 metabolic modelling	COBRApy	0.26.2 (optlang 1.6.1, swiglpk 5.0.12; GLPK)	-	environment records collected for the verification package	python venv
+06 metabolic modelling	GUNC	1.1.1	gunc_db_gtdb95.dmnd	environment records collected for the verification package	conda env (pg_gunc)
+07 plate mapping	CoverM	0.7.0	-	15_plate_mapping/coverm_raw/logs	coverm_0.7.0.sif
+08 virome	geNomad	1.12.0	geNomad DB 1.9 (version.txt); score calibration on	16_virome/recompute_v15/logs/v1a_rf_genomad_*.out; recompute report V2	genomad container
+08 virome	VirSorter2	2.2.4	VS2 DB (default groups dsDNAphage + ssDNA); CEMG extended catalogue and caller-sensitivity sets on both arms (Table S9, Fig S9); min score 0.5; pinned env with Python 3.8.20 and scikit-learn 0.22.1	16_virome/original_cemg/logs; 16_virome/caller_sensitivity_v15 (Addendum 3, V1b-1)	packed conda env
+08 virome	CheckV	1.1.1	CheckV DB v1.5	16_virome/recompute_v15/logs/v1b_*.out; recompute report V2	container
+08 virome	BACPHLIP	0.9.6	-	recompute report V2	bacphlip_0.9.6.sif
+08 virome	CoverM	0.7.0	-	16_virome/recompute_v15/logs/v1e_map_*.out	coverm_0.7.0.sif
+08 virome	seqtk	1.4-r122	sample -s 42, 3 M pairs	recompute report V2	module
+08 virome	iPHoP	1.4.2	iphop_db (version string not recorded in the logs)	16_virome/original_cemg/scripts (iphop_1.4.2 container)	iphop_1.4.2.sif
+08 virome	BLAST+ with CheckV anicalc/aniclust	version not recorded	-	16_virome/original_cemg/scripts/a4_checkv_cluster.sh	container
+05 annotation	DIAMOND (But search for VFA calls)	2.1.11	8 But references + 6 related CoA-transferases (but_refs_and_competitors.faa); blastp --sensitive	13_annotation/vfa_v15/logs (a10_but_diamond.9757005.log) ("diamond version 2.1.11")	module (StdEnv/2023)
