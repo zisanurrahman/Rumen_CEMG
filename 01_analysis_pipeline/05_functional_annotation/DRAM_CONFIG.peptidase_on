@@ -1,0 +1,34 @@
+{
+  "search_databases": {
+    "kegg": null,
+    "kofam_hmm": "${DB_DIR}/dram/kofam_profiles.hmm",
+    "kofam_ko_list": "${DB_DIR}/dram/kofam_ko_list.tsv",
+    "uniref": null,
+    "pfam": null,
+    "dbcan": "${DB_DIR}/dram/dbCAN-HMMdb-V12.txt",
+    "viral": null,
+    "peptidase": "${DB_DIR}/dram/peptidases.20260617.mmsdb",
+    "vogdb": "${DB_DIR}/dram/vog_latest_hmms.txt",
+    "camper_fa_db": null,
+    "camper_fa_db_cutoffs": null,
+    "camper_hmm": null
+  },
+  "custom_dbs": null,
+  "database_descriptions": {
+    "pfam_hmm": null,
+    "pfam_hmm_dat": null,
+    "dbcan_fam_activities": "${DB_DIR}/dram/CAZyDB.08062022.fam-activities.txt",
+    "dbcan_subfam_ec": "${DB_DIR}/dram/CAZyDB.08062022.fam.subfam.ec.txt",
+    "vog_annotations": "${DB_DIR}/dram/vog_annotations_latest.tsv.gz"
+  },
+  "dram_sheets": {
+    "camper_distillate": null,
+    "genome_summary_form": "${DB_DIR}/dram/genome_summary_form.20260617.tsv",
+    "module_step_form": "${DB_DIR}/dram/module_step_form.20260617.tsv",
+    "etc_module_database": "${DB_DIR}/dram/etc_mdoule_database.20260617.tsv",
+    "function_heatmap_form": "${DB_DIR}/dram/function_heatmap_form.20260617.tsv",
+    "amg_database": "${DB_DIR}/dram/amg_database.20260617.tsv"
+  },
+  "description_db": "${DB_DIR}/dram/description.db",
+  "dram_version": "1.5.0"
+}
