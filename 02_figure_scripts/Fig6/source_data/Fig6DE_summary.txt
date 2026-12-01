@@ -1,0 +1,20 @@
+input Revision_2026-11-18_A2/tables/vfa/vfa_calls_v15_final_r2.tsv f29274045b194097cc939f7b95cc0450
+input Annotation/combined/mpc_rumen_guilds_per_genome.tsv 026f8ba53fab9542db759068a83852ce
+input Manuscript/coauthor_revision_2026-08/data/p3_model_grade.tsv 59696954e67827a6ae30216cbea8dd1e
+input Manuscript/coauthor_revision_2026-08/data/p3_gapfill_dependence.tsv bc45dcfc733780278f2940bde3be19c2
+ASSERT HQ134 column == p3_model_grade quantitative CEMG (134): OK
+BASELINE v14 marker basis: 366 [245, 17, 35] 134 [121, 8, 11]
+BASELINE FBA defensible of 134: [76, 62, 27]
+v15 route calls (primary): 366 [235, 35, 34] 134 [114, 17, 16]
+ASSERT primary counts == r2 DONE file and expectation (CEMG 235/35/34 i.e. propionate 35/366 = 9.6%; HQ134 114/17/16): OK
+RF propionate (r2): 0
+KOfam-only lower bound: 366 [179, 19, 28] 134 [100, 10, 13]
+  acetate: 366 235 (64.2%; v14 245, 66.9%); 134 114 (85.1%; v14 121); FBA 76 (56.7%); FBA/marker 0.67x
+  propionate: 366 35 (9.6%; v14 17, 4.6%); 134 17 (12.7%; v14 8); FBA 62 (46.3%); FBA/marker 3.65x
+  butyrate: 366 34 (9.3%; v14 35, 9.6%); 134 16 (11.9%; v14 11); FBA 27 (20.1%); FBA/marker 1.69x
+  overlap acetate (134): both 68, route only 46, FBA only 8
+  overlap propionate (134): both 11, route only 6, FBA only 51
+  overlap butyrate (134): both 9, route only 7, FBA only 18
+changed vs rule C2 table: {('D', 'Propionate', 'All CEMG MAGs (n = 366)'): (37, 35)}
+ASSERT only D propionate 366 changed (37 -> 35); panel E unchanged: OK
+DONE_OK

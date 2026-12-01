@@ -1,0 +1,47 @@
+input Manuscript/coauthor_revision_2026-08/data/mag_cazy_family_counts.tsv 16f1460a6706622ec80a82bd57de289e
+input Manuscript/coauthor_revision_2026-08/data/mag_by_medium_detection.tsv e69d63e3ea0dcc1a1f805ce0055108e1
+input Manuscript/coauthor_revision_2026-08/data/mag_fibre_guilds.tsv 3cfc45d9306ff3fbb59f29fb7f7d54db
+input Manuscript/v14_tracked/Tables/Table S6.csv 428e39142ec399511d1e3e0ddac30afc
+input Annotation/combined/bugfix/hydrogenase_class_per_genome_HydDB.tsv e66ac1db15b216ff838d7c06ab23778b
+ASSERT Table S6 hydrogenase classes == HydDB per-genome table (412 x 3): OK
+CEMG genomes with [NiFe] group-2 (not a Table S6 column): 6; of these without any Table S6 class: 2 ['C1_CEMG_metabat2_bin.97', 'C8_CEMG_concoct_137']
+CEMG hydrogenase carriers (Table S6 classes): 190 of 366; without GTDB genus: 9
+BASELINE v12 rule (hand list of 20, top 11) reproduces the v14 Fig 6A bars exactly (11 genera x 3 classes): OK
+ASSERT new rule (>= 4 carriers, GTDB genus): 17 genera as in Addendum 1: OK
+with group-2 counted as a carrier class, genera >= 4 unchanged: True
+dropped from v14 panel (fewer than 4 carriers): ['Lachnocurva', 'Anaerovibrio', 'Petrimonas']; added: ['Corynebacterium', 'Olsenella_J', 'Peptostreptococcus', 'NK4A144', 'Anaerococcus', 'Neofamilia', 'Peptoniphilus_A', 'Porphyromonas', 'XBD2001']
+  Butyrivibrio: carriers 11, [FeFe] 6, Ech 9, [NiFe] group-1 0, group-2 0
+  Veillonella: carriers 5, [FeFe] 5, Ech 0, [NiFe] group-1 3, group-2 0
+medium baseline detection %: {'M9_cellulose': 21.1, 'M9_xylan': 20.6, 'M9_inulin': 25.5, 'FAA_b': 34.0, 'CBA': 31.6, 'PEA': 23.1, 'YCFAG': 18.7, 'BHI': 17.0, 'FAA': 11.4, 'RM02': 10.0, 'GIFU': 7.5}
+BASELINE make_figS12 logic reproduces v14 Fig 6B rows, n and asterisks (23 families): OK
+  GH5: enriched OR 2.71, detected on any M9 41.7% of carriers vs 20.9% of non-carriers, q 0.00031, v15 mark *
+  GH9: enriched OR 2.73, detected on any M9 45.5% of carriers vs 23.4% of non-carriers, q 0.0053, v15 mark *
+  GH10: enriched OR 3.96, detected on any M9 53.5% of carriers vs 22.5% of non-carriers, q 0.00022, v15 mark *
+  GH26: enriched OR 2.11, detected on any M9 40.0% of carriers vs 24.0% of non-carriers, q 0.035, v15 mark *
+  GH43: enriched OR 5.92, detected on any M9 51.7% of carriers vs 15.3% of non-carriers, q 4.1e-12, v15 mark *
+  GH51: enriched OR 6.59, detected on any M9 58.8% of carriers vs 17.8% of non-carriers, q 1.5e-11, v15 mark *
+  GH53: enriched OR 3.19, detected on any M9 48.1% of carriers vs 22.5% of non-carriers, q 0.00075, v15 mark *
+  GH115: enriched OR 2.64, detected on any M9 45.5% of carriers vs 24.0% of non-carriers, q 0.017, v15 mark *
+  GH120: enriched OR 33.20, detected on any M9 90.5% of carriers vs 22.3% of non-carriers, q 1.3e-09, v15 mark *
+  GH28: enriched OR 2.05, detected on any M9 38.5% of carriers vs 23.3% of non-carriers, q 0.018, v15 mark *
+  PL9: enriched OR 2.49, detected on any M9 44.1% of carriers vs 24.1% of non-carriers, q 0.018, v15 mark *
+  PL11: enriched OR 3.46, detected on any M9 51.5% of carriers vs 23.5% of non-carriers, q 0.0027, v15 mark *
+  CE8: enriched OR 2.99, detected on any M9 46.4% of carriers vs 22.5% of non-carriers, q 0.0011, v15 mark *
+  CE12: enriched OR 2.90, detected on any M9 46.7% of carriers vs 23.2% of non-carriers, q 0.0033, v15 mark *
+  GH13: enriched OR 10.55, detected on any M9 33.4% of carriers vs 4.5% of non-carriers, q 8.4e-10, v15 mark *
+  GH15: depleted OR 0.00, detected on any M9 0.0% of carriers vs 27.5% of non-carriers, q 0.0016, v15 mark †
+  GH31: enriched OR 3.01, detected on any M9 41.7% of carriers vs 19.2% of non-carriers, q 2.8e-05, v15 mark *
+  GH57: depleted OR 0.33, detected on any M9 11.3% of carriers vs 27.9% of non-carriers, q 0.017, v15 mark †
+  GH77: enriched OR 1.86, detected on any M9 31.6% of carriers vs 19.9% of non-carriers, q 0.015, v15 mark *
+depleted and significant: ['GH15', 'GH57']
+definition 2 families absent from mag_cazy_family_counts.tsv (0 carriers): ['GH44', 'GH45', 'GH54', 'GH6']
+definition 2 cellulose: carriers GH5 96, GH6 0, GH8 40, GH9 44, GH44 0, GH45 0, GH48 4
+definition 2 hemicellulose: carriers GH10 43, GH11 6, GH26 45, GH43 118, GH51 80, GH53 52, GH54 0, GH67 21, GH115 33, GH120 21
+definition 2 pectin: carriers GH28 65, PL1 32, PL9 34, PL10 12, PL11 33, PL12 13, CE8 56
+definition 2 starch: carriers GH13 302, GH15 26, GH31 120, GH57 53, GH77 206, GH97 60
+v15 panel B rows (definition 2, >= 20 carriers): ['GH5*', 'GH8', 'GH9*', 'GH10*', 'GH26*', 'GH43*', 'GH51*', 'GH53*', 'GH67', 'GH115*', 'GH120*', 'GH28*', 'PL1', 'PL9*', 'PL11*', 'CE8*', 'GH13*', 'GH15†', 'GH31*', 'GH57†', 'GH77*', 'GH97']
+rows dropped vs v14: ['CE12'] ; added: []
+marks changed by the new BH family set: none
+taxa (phylum-grouped): [('Lactobacillaceae', 25), ('Lachnospiraceae', 45), ('Selenomonadaceae', 14), ('Streptococcaceae', 10), ('Peptoniphilaceae', 18), ('Bacteroidaceae', 38), ('Atopobiaceae', 18), ('Actinomycetaceae', 11), ('Mycobacteriaceae', 12)]
+BASELINE make_figS12 logic reproduces the v14 Fig 6C families, n and row order (grouped by phylum, then mean M9 enrichment; 9 rows): OK
+DONE_OK

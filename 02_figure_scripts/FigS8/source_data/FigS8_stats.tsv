@@ -1,0 +1,7 @@
+set	panel	CEMG_gt_RF_cows	exact_p
+genomad	B	4/9	0.1641
+genomad	D	2/9	0.0195
+vs2	B	7/9	0.1289
+vs2	D	6/9	0.7344
+union	B	4/9	0.6523
+union	D	3/9	0.6523

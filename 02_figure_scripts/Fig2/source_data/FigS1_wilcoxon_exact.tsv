@@ -1,0 +1,13 @@
+level	labelling	threshold	median_CEMG	median_RF	cows_CEMG_gt_RF	p_wilcoxon_exact	p_scipy_previous	ties_in_abs_diff
+genus	published	0.001	130	77	9	0.0039	0.0039	False
+genus	published	0.01	100	51	9	0.0039	0.0039	True
+genus	published	0.1	59	20	9	0.0039	0.0039	True
+genus	relabelled	0.001	398	358	5	0.6367	0.6523	True
+genus	relabelled	0.01	162	170	4	0.6406	0.5754	False
+genus	relabelled	0.1	71	42	9	0.0039	0.0039	True
+species	published	0.001	2268	4146	0	0.0039	0.0039	False
+species	published	0.01	666	1418	0	0.0039	0.0039	False
+species	published	0.1	236	188	9	0.0039	0.0039	True
+species	relabelled	0.001	1752	2335	1	0.0117	0.0117	False
+species	relabelled	0.01	449	1027	0	0.0039	0.0039	False
+species	relabelled	0.1	164	203	0	0.0039	0.0039	True

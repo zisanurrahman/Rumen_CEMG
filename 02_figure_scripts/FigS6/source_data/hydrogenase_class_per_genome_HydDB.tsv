@@ -1,0 +1,413 @@
+genome_id	gtdb_taxonomy	FeFe	NiFe_grp1_uptake	NiFe_grp2	NiFe_grp3	NiFe_grp4_Ech	Fe_Hmd	H2_producing	H2_uptake
+C1_CEMG_concoct_105_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus;s__Lacticaseibacillus rhamnosus	1	0	0	0	0	0	1	0
+C1_CEMG_concoct_10_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus panis_A	0	0	0	0	0	0	0	0
+C1_CEMG_concoct_116	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Minthosoma;s__Minthosoma sp900318775	0	0	0	0	0	0	0	0
+C1_CEMG_concoct_12	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__UBA2897;s__UBA2897 sp002350105	1	1	0	0	0	0	1	1
+C1_CEMG_concoct_128	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactiplantibacillus;s__Lactiplantibacillus plantarum	0	0	0	0	0	0	0	0
+C1_CEMG_concoct_133	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus terrae	0	1	0	0	1	0	1	1
+C1_CEMG_concoct_153	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas thermotolerans	0	0	0	0	0	0	0	0
+C1_CEMG_concoct_49	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Rhodococcus;s__Rhodococcus sacchari	0	0	0	0	0	0	0	0
+C1_CEMG_concoct_75_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900316625	1	0	0	0	1	0	1	0
+C1_CEMG_concoct_80_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Dialisteraceae;g__Dialister;s__Dialister sp900314595	0	0	0	0	1	0	1	0
+C1_CEMG_concoct_84	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides pyogenes	2	0	0	0	0	0	1	0
+C1_CEMG_concoct_98	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Klebsiella;s__Klebsiella pneumoniae	0	0	0	0	1	0	1	0
+C1_CEMG_maxbin2_bin.018_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__	0	0	0	0	0	0	0	0
+C1_CEMG_maxbin2_bin.022	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A sp000686945	1	1	0	0	1	0	1	1
+C1_CEMG_maxbin2_bin.025_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245	0	0	0	0	0	0	0	0
+C1_CEMG_maxbin2_bin.101_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella sp938010505	2	0	0	0	0	0	1	0
+C1_CEMG_maxbin2_bin.102	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Anaerovibrio;s__Anaerovibrio lipolyticus_A	2	0	0	0	1	0	1	0
+C1_CEMG_maxbin2_bin.109_sub	d__Bacteria;p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina	1	0	0	0	0	0	1	0
+C1_CEMG_maxbin2_bin.120_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316565	0	0	0	0	0	0	0	0
+C1_CEMG_maxbin2_bin.129	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_L;s__Olsenella_L kribbiana	2	0	0	0	0	0	1	0
+C1_CEMG_maxbin2_bin.131	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900317915	1	0	0	0	1	0	1	0
+C1_CEMG_metabat2_bin.107	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYFJ01;s__JAAYFJ01 sp964344295	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.116_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.124	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900539765	1	0	0	0	0	0	1	0
+C1_CEMG_metabat2_bin.129	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__UBA2897;s__UBA2897 sp900315155	1	1	0	0	0	0	1	1
+C1_CEMG_metabat2_bin.139	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.141_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium neomassiliense	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.18_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A sp000702005	0	1	0	0	1	0	1	1
+C1_CEMG_metabat2_bin.20	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__	0	1	0	0	0	0	0	1
+C1_CEMG_metabat2_bin.3	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.31_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Helcococcus;s__	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.33	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Vibrio;s__Vibrio cincinnatiensis_A	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.39_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus sp944327175	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.49	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A levii	1	0	0	0	0	0	1	0
+C1_CEMG_metabat2_bin.68	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Hydrogenophaga;s__Hydrogenophaga sp028698005	0	1	1	0	0	0	0	1
+C1_CEMG_metabat2_bin.75	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter sp012371325	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.77	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella pyruvativorans	2	0	0	0	0	0	1	0
+C1_CEMG_metabat2_bin.82	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Muribaculaceae;g__Sodaliphilus;s__Sodaliphilus pleomorphus	0	0	0	0	0	0	0	0
+C1_CEMG_metabat2_bin.97	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Hydrogenophaga;s__	0	0	2	0	0	0	0	0
+C1_RF_21	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925	0	0	0	0	0	0	0	0
+C1_RF_91	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902800585	0	0	0	0	0	0	0	0
+C1_RF_bin.012	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705	0	0	0	0	0	0	0	0
+C1_RF_bin.013	d__Bacteria;p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__UBA1067;s__	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_0	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C	1	0	0	0	1	0	1	0
+C2_CEMG_concoct_110_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus henryi	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_112_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_F;s__Clostridium_F botulinum_A	5	1	0	0	0	0	1	1
+C2_CEMG_concoct_114	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas_A;s__Dysgonomonas_A capnocytophagoides	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_118	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans	0	1	0	0	2	0	1	1
+C2_CEMG_concoct_125	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900317915	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_127_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_140	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395	0	0	0	0	1	0	1	0
+C2_CEMG_concoct_154_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_160_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Lampropedia;s__	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_177_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Massilibacteroides;s__Massilibacteroides sp023429375	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_18_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium neomassiliense	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_195	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_B;s__Clostridium_B tyrobutyricum	2	0	0	0	0	0	1	0
+C2_CEMG_concoct_196_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_G;s__	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_199_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__	2	0	0	0	0	0	1	0
+C2_CEMG_concoct_201_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_29_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__	0	0	0	0	1	0	1	0
+C2_CEMG_concoct_2_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Citrobacter_A;s__Citrobacter_A farmeri	0	1	0	0	1	0	1	1
+C2_CEMG_concoct_35	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella rodentium	2	1	0	0	0	0	1	1
+C2_CEMG_concoct_43_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii	2	0	0	0	0	0	1	0
+C2_CEMG_concoct_44	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D innesii	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_50_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas kerstersii	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_52_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp900114405	2	0	0	0	0	0	1	0
+C2_CEMG_concoct_54_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__S5-A14a;s__	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_59	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp002007235	2	0	0	0	0	0	1	0
+C2_CEMG_concoct_77	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Aerococcaceae;g__Eremococcus;s__Eremococcus coleocola	0	0	0	0	0	0	0	0
+C2_CEMG_concoct_8	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.013	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium vitaeruminis	0	1	0	0	0	0	0	1
+C2_CEMG_maxbin2_bin.017_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum	3	0	0	0	0	0	1	0
+C2_CEMG_maxbin2_bin.029	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans	1	1	0	0	1	0	1	1
+C2_CEMG_maxbin2_bin.049_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.050	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella ruminicola	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.057_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__Succinivibrio;s__Succinivibrio sp900317105	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.082	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_A;s__Enterococcus_A gilvus	1	0	0	0	0	0	1	0
+C2_CEMG_maxbin2_bin.089_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.091_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.092_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A somerae	1	0	0	0	0	0	1	0
+C2_CEMG_maxbin2_bin.094_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas;s__Dysgonomonas gadei	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.118	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter piscicola_A	0	0	0	0	0	0	0	0
+C2_CEMG_maxbin2_bin.129	d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Arcobacteraceae;g__Aliarcobacter;s__Aliarcobacter skirrowii	0	1	0	0	0	0	0	1
+C2_CEMG_maxbin2_bin.152	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Stenotrophomonas;s__	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.10	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium globosum	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.107	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-411;s__CAG-411 sp902786205	2	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.117_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__CAG-791 sp900317555	2	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.149	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__JAAYQA01 sp945910665	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.156_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium;s__Clostridium sp902785295	1	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.162_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.33	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus ingluviei	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.53	d__Bacteria;p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina	1	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.54	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__JAEWGM01;s__JAEWGM01 sp023388315	2	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.59	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella sp000688015	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.76	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Amphibacillaceae;g__Virgibacillus;s__Virgibacillus proomii	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.8	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.85	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium phoceense_A	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.88	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp945873145	0	0	0	0	0	0	0	0
+C2_CEMG_metabat2_bin.89	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Natronincolaceae;g__;s__	5	0	0	0	0	0	1	0
+C2_CEMG_metabat2_bin.91	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini	0	0	0	0	0	0	0	0
+C2_RF_152	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925	0	0	0	0	0	0	0	0
+C2_RF_23	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__	0	0	0	0	0	0	0	0
+C2_RF_26	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Enterocola;s__Enterocola sp900316125	0	0	0	0	0	0	0	0
+C2_RF_29	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645	0	0	0	0	0	0	0	0
+C2_RF_83	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_F;g__Duodenibacillus;s__Duodenibacillus sp900315045	0	1	0	0	0	0	0	1
+C2_RF_bin.27	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp946616285	1	0	0	0	0	0	1	0
+C2_RF_bin.6	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__P3;g__Colimorpha;s__	4	0	0	0	0	0	1	0
+C3_CEMG_concoct_109	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435	2	0	0	0	0	0	1	0
+C3_CEMG_concoct_110_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp943908415	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_111_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Pseudobutyrivibrio;s__Pseudobutyrivibrio sp024681435	0	0	0	0	1	0	1	0
+C3_CEMG_concoct_113_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus_A;s__Vagococcus_A lutrae	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_118	d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides bovis	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_12	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans	0	1	0	0	1	0	1	1
+C3_CEMG_concoct_127_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C	1	0	0	0	1	0	1	0
+C3_CEMG_concoct_148	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus paralicheniformis	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_166_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_170	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Aerococcaceae;g__Eremococcus;s__Eremococcus coleocola	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_17_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__Succinivibrio;s__Succinivibrio sp900317105	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_190	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__CAG-791 sp900317555	2	0	0	0	1	0	1	0
+C3_CEMG_concoct_3	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Tractidigestivibacter;s__Tractidigestivibacter sp900548775	2	0	0	0	0	0	1	0
+C3_CEMG_concoct_32	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_33	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_E;s__	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_42	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955	2	0	0	0	0	0	1	0
+C3_CEMG_concoct_5_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides uniformis	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_74	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__	1	0	0	0	0	0	1	0
+C3_CEMG_concoct_75_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Dialisteraceae;g__Allisonella;s__Allisonella histaminiformans	0	0	0	0	0	0	0	0
+C3_CEMG_concoct_89_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans	0	0	0	0	3	0	1	0
+C3_CEMG_maxbin2_bin.001	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas kerstersii	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.004	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas sp947306475	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.006	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Exercitatus;s__Exercitatus varius	0	1	0	0	1	0	1	1
+C3_CEMG_maxbin2_bin.016	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__	0	1	0	0	0	0	0	1
+C3_CEMG_maxbin2_bin.018_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.029	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium merycicum	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.030_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__Peptoniphilus_A olsenii	2	0	0	0	0	0	1	0
+C3_CEMG_maxbin2_bin.039_sub	d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Campylobacteraceae;g__Campylobacter_B;s__	1	1	0	0	0	0	1	1
+C3_CEMG_maxbin2_bin.041_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium hindlerae	0	1	0	0	0	0	0	1
+C3_CEMG_maxbin2_bin.046	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Massilibacteroides;s__Massilibacteroides sp023429375	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.052_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp002007235	2	0	0	0	0	0	1	0
+C3_CEMG_maxbin2_bin.080_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus;s__Vagococcus carniphilus	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.092	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus orisratti	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.114	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp036570325	0	0	0	0	0	0	0	0
+C3_CEMG_maxbin2_bin.119_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900546675	1	0	0	0	0	0	1	0
+C3_CEMG_metabat2_bin.105	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Proteiniphilum;s__Proteiniphilum saccharofermentans	2	0	0	0	0	0	1	0
+C3_CEMG_metabat2_bin.140	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_G;s__Clostridium_G tetani	2	0	0	0	0	0	1	0
+C3_CEMG_metabat2_bin.23_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni	0	0	0	0	0	0	0	0
+C3_CEMG_metabat2_bin.33_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Petrimonas;s__Petrimonas mucosa	2	0	0	0	0	0	1	0
+C3_CEMG_metabat2_bin.71_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495	0	0	0	0	1	0	1	0
+C3_CEMG_metabat2_bin.87	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Petrimonas;s__	3	0	0	0	0	0	1	0
+C3_CEMG_metabat2_bin.97_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAJMZJ01;s__JAJMZJ01 sp021012875	1	0	0	0	0	0	1	0
+C3_RF_171	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645	0	0	0	0	0	0	0	0
+C3_RF_212	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__WCHB1-69;g__F23-D06;s__F23-D06 sp946413585	1	0	0	0	0	0	1	0
+C3_RF_3	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__Colicola sp902785605	0	0	0	0	0	0	0	0
+C3_RF_53	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp900317925	1	0	0	0	0	0	1	0
+C3_RF_56	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA3663;g__Liminaster;s__Liminaster sp905236195	0	0	0	0	0	0	0	0
+C3_RF_bin.17	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318395	0	0	0	0	0	0	0	0
+C3_RF_bin.31	d__Bacteria;p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__UBA1067;s__	1	0	0	0	0	0	1	0
+C3_RF_bin.39	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318795	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_102_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__CAJOGH01 sp905233865	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_109_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp022770135	1	0	0	0	0	0	1	0
+C4_CEMG_concoct_112	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395	0	0	0	0	1	0	1	0
+C4_CEMG_concoct_114	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_129	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__	1	0	0	0	0	0	1	0
+C4_CEMG_concoct_13	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Atopobium;s__Atopobium sp034113385	2	0	0	0	0	0	1	0
+C4_CEMG_concoct_131	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_14	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus henryi	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_141_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_150_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio hungatei	0	0	0	0	1	0	1	0
+C4_CEMG_concoct_15_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__Peptoniphilus_A olsenii	1	0	0	0	0	0	1	0
+C4_CEMG_concoct_179	d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Mesorhizobium;s__Mesorhizobium lusatiense	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_1_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum	2	0	0	0	0	0	1	0
+C4_CEMG_concoct_25_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_31_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans	0	1	0	0	1	0	1	1
+C4_CEMG_concoct_45_sub	d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Campylobacteraceae;g__Campylobacter_B;s__Campylobacter_B sp017469645	0	1	0	0	1	0	1	1
+C4_CEMG_concoct_49_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056685	1	0	0	0	1	0	1	0
+C4_CEMG_concoct_50_sub	d__Bacteria;p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii	0	1	0	0	1	0	1	1
+C4_CEMG_concoct_64	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lacrimispora;s__Lacrimispora xylanolytica	2	0	0	0	1	0	1	0
+C4_CEMG_concoct_67_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis	4	0	0	0	0	0	1	0
+C4_CEMG_concoct_7	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus licheniformis	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_75	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_79_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Cytobacillaceae;g__Niallia;s__Niallia circulans_A	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_81	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp946404845	1	0	0	0	0	0	1	0
+C4_CEMG_concoct_89_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Aedoeadaptatus;s__	1	0	0	0	0	0	1	0
+C4_CEMG_concoct_9	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	0	0	0	0	0	0	0	0
+C4_CEMG_concoct_94	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus mirabilis	0	1	0	0	1	0	1	1
+C4_CEMG_maxbin2_bin.001	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus equinus	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.003	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Weeksellaceae;g__Daejeonia;s__Daejeonia sp002484105	0	1	0	0	0	0	0	1
+C4_CEMG_maxbin2_bin.016	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Anaerovibrio;s__Anaerovibrio lipolyticus_A	2	0	0	0	1	0	1	0
+C4_CEMG_maxbin2_bin.030	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium nuruki	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.076	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium ruminantium	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.110_sub	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435	1	0	0	0	0	0	1	0
+C4_CEMG_maxbin2_bin.111_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides sp050908905	3	0	0	0	0	0	1	0
+C4_CEMG_maxbin2_bin.116_sub	d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Pseudochrobactrum;s__Pseudochrobactrum asaccharolyticum_A	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.117	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Thiopseudomonas;s__	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.122	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Filifactoraceae;g__Filifactor;s__Filifactor villosus	1	0	0	0	0	0	1	0
+C4_CEMG_maxbin2_bin.137	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sp012735335	0	0	0	0	0	0	0	0
+C4_CEMG_maxbin2_bin.139	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp002007215	1	0	0	0	1	0	1	0
+C4_CEMG_maxbin2_bin.140	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas formosensis	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.13	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Oligella;s__	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.141	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495	0	0	0	0	1	0	1	0
+C4_CEMG_metabat2_bin.41_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp943914475	1	0	0	0	0	0	1	0
+C4_CEMG_metabat2_bin.50	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira;s__Lachnospira multipara	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.6	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__	1	0	0	0	0	0	1	0
+C4_CEMG_metabat2_bin.66	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus buchneri	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.73	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium sp012838715	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.76_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Leucobacter;s__Leucobacter sp050175655	0	0	0	0	0	0	0	0
+C4_CEMG_metabat2_bin.81_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Brevibacteriaceae;g__Brevibacterium;s__Brevibacterium gallinarum	0	0	0	0	0	0	0	0
+C4_RF_23_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925	0	0	0	0	0	0	0	0
+C4_RF_37	d__Bacteria;p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__RUG572;s__	1	0	0	0	0	0	1	0
+C4_RF_bin.004	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_113	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus;s__Peptoniphilus indolicus	2	0	0	0	0	0	1	0
+C5_CEMG_concoct_115	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Serpens;s__Serpens flexibilis	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_116_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395	0	0	0	0	1	0	1	0
+C5_CEMG_concoct_118_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_C;s__Selenomonas_C bovis	3	1	0	0	0	0	1	1
+C5_CEMG_concoct_122	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus gallolyticus	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_130	d__Bacteria;p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii	0	1	0	0	2	0	1	1
+C5_CEMG_concoct_147	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Escherichia;s__Escherichia coli	0	2	0	0	2	0	1	1
+C5_CEMG_concoct_25_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_29	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_30	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella sp000688015	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_59	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus licheniformis	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_62_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp900114405	3	0	0	0	0	0	1	0
+C5_CEMG_concoct_70	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans	1	0	0	0	0	0	1	0
+C5_CEMG_concoct_72	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Pseudobutyrivibrio;s__Pseudobutyrivibrio ruminis	0	0	0	0	0	0	0	0
+C5_CEMG_concoct_73	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans	0	1	0	0	1	0	1	1
+C5_CEMG_concoct_79	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii	1	0	0	0	0	0	1	0
+C5_CEMG_concoct_8	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	2	0	0	0	0	0	1	0
+C5_CEMG_maxbin2_bin.022_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella ruminicola	0	0	0	0	0	0	0	0
+C5_CEMG_maxbin2_bin.026_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum	3	0	0	0	0	0	1	0
+C5_CEMG_maxbin2_bin.028_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium nuruki	0	0	0	0	0	0	0	0
+C5_CEMG_maxbin2_bin.034	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Basfia;s__Basfia succiniciproducens	0	1	0	0	0	0	0	1
+C5_CEMG_maxbin2_bin.042_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__	0	0	0	0	0	0	0	0
+C5_CEMG_maxbin2_bin.094_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Aedoeadaptatus;s__	1	0	0	0	0	0	1	0
+C5_CEMG_maxbin2_bin.100	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Advenella;s__Advenella alkanexedens	0	0	0	0	0	0	0	0
+C5_CEMG_maxbin2_bin.103	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lacrimispora;s__Lacrimispora xylanolytica	3	0	0	0	1	0	1	0
+C5_CEMG_metabat2_bin.104	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides pyogenes	2	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.105_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495	0	0	0	0	1	0	1	0
+C5_CEMG_metabat2_bin.15	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp002007215	1	0	0	0	1	0	1	0
+C5_CEMG_metabat2_bin.21	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp022770135	1	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.24	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus amylovorus	0	0	0	0	0	0	0	0
+C5_CEMG_metabat2_bin.35	d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides bovis	1	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.40	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015	2	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.44_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas;s__Dysgonomonas mossii	0	0	0	0	0	0	0	0
+C5_CEMG_metabat2_bin.9	d__Bacteria;p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Sharpea;s__Sharpea azabuensis	2	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.92	d__Bacteria;p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_C;s__Fusobacterium_C necrophorum	2	0	0	0	0	0	1	0
+C5_CEMG_metabat2_bin.99	d__Bacteria;p__Bacillota;c__Clostridia;o__Saccharofermentanales;f__DTU023;g__SFGY01;s__	3	0	0	0	0	0	1	0
+C5_RF_149	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__F082;g__Limimorpha;s__Limimorpha sp902769815	1	0	0	0	0	0	1	0
+C5_RF_157	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp902768985	0	0	0	0	0	0	0	0
+C5_RF_8	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318555	0	0	0	0	0	0	0	0
+C5_RF_90	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925	2	0	0	0	1	0	1	0
+C5_RF_bin.044_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__WCHB1-69;g__F23-D06;s__	0	0	0	0	0	0	0	0
+C5_RF_bin.21	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902761605	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_10	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas xiamenensis	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_101	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__JAAYQA01 sp945910665	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_13	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas berkeleyensis	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_130	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__	1	0	0	0	0	0	1	0
+C6_CEMG_concoct_150	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Propionibacteriales;f__Propionibacteriaceae;g__Propionibacterium;s__Propionibacterium australiense	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_152	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus pumilus	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_156_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_159	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnotalea;s__Lachnotalea soehngenii	3	0	0	0	0	0	1	0
+C6_CEMG_concoct_17_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__	2	0	0	0	0	0	1	0
+C6_CEMG_concoct_52	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella rodentium	2	1	0	0	0	0	1	1
+C6_CEMG_concoct_59	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Paracandidimonas;s__	0	0	0	0	1	0	1	0
+C6_CEMG_concoct_63	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__	2	0	0	0	0	0	1	0
+C6_CEMG_concoct_66	d__Bacteria;p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii	0	1	0	0	2	0	1	1
+C6_CEMG_concoct_70	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Proteiniphilum;s__Proteiniphilum acetatigenes	2	0	0	0	0	0	1	0
+C6_CEMG_concoct_80	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	2	0	0	0	0	0	1	0
+C6_CEMG_concoct_87	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__	0	0	0	0	0	0	0	0
+C6_CEMG_concoct_90	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Trueperella;s__Trueperella sp964344395	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.014	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.021	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Cardiobacteriales;f__Wohlfahrtiimonadaceae;g__CALZBJ01;s__CALZBJ01 sp012513365	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.029	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.059	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Ligilactobacillus;s__Ligilactobacillus ruminis	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.064	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Pauljensenia;s__Pauljensenia hyovaginalis	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.069	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__	1	0	0	0	0	0	1	0
+C6_CEMG_maxbin2_bin.076_sub	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans	0	1	0	0	2	0	1	1
+C6_CEMG_maxbin2_bin.102	d__Bacteria;p__Bacillota;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Fontibacillus;s__Fontibacillus aceti	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.106	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__	1	0	0	0	0	0	1	0
+C6_CEMG_maxbin2_bin.115	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Kerstersia;s__Kerstersia gyiorum	0	0	0	0	1	0	1	0
+C6_CEMG_maxbin2_bin.118_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales_A;f__Planococcaceae;g__Solibacillus;s__Solibacillus silvestris	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.120_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D gallinarum	0	0	0	0	0	0	0	0
+C6_CEMG_maxbin2_bin.143_sub	d__Bacteria;p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Sharpea;s__Sharpea azabuensis	2	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.10	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAEXCD01;s__JAEXCD01 sp023393715	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.101	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.103_sub	d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Mesorhizobium;s__Mesorhizobium sp022833215	0	1	1	0	0	0	0	1
+C6_CEMG_metabat2_bin.106_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.111	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__MR-S7;s__MR-S7 sp000400995	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.119	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__JAEWGM01;s__JAEWGM01 sp023388315	2	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.12_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.131	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus sp900315205	4	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.137	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans	0	1	0	0	0	0	0	1
+C6_CEMG_metabat2_bin.150	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__	2	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.153	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__	1	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.159	d__Bacteria;p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium;s__	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.20_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.31	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__	1	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.56	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435	2	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.60	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__	0	0	0	0	1	0	1	0
+C6_CEMG_metabat2_bin.69	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Stenotrophomonas;s__Stenotrophomonas acidaminiphila_A	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.85	d__Bacteria;p__Bacillota;c__Clostridia;o__Saccharofermentanales;f__DTU023;g__SFGY01;s__	3	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.88	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_F;s__Clostridium_F botulinum_A	3	0	0	0	0	0	1	0
+C6_CEMG_metabat2_bin.94	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium odoratum_A	0	0	0	0	0	0	0	0
+C6_CEMG_metabat2_bin.99_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella bryantii	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_117	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus amylovorus	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_12	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__	1	0	0	0	0	0	1	0
+C7_CEMG_concoct_120	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902792635	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_134_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_F;s__	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_143	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_27_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Kosakonia;s__Kosakonia cowanii	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_63	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__	1	0	0	0	0	0	1	0
+C7_CEMG_concoct_64	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella parvula_B	2	1	0	0	0	0	1	1
+C7_CEMG_concoct_87	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655	0	0	0	0	0	0	0	0
+C7_CEMG_concoct_90	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J umbonata_A	2	0	0	0	0	0	1	0
+C7_CEMG_concoct_96	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Weimeria;s__Weimeria sp902803645	1	0	0	0	0	0	1	0
+C7_CEMG_maxbin2_bin.037	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A caprae	1	1	0	0	1	0	1	1
+C7_CEMG_maxbin2_bin.039_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactiplantibacillus;s__Lactiplantibacillus plantarum	0	0	0	0	0	0	0	0
+C7_CEMG_maxbin2_bin.044_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Kerstersia;s__Kerstersia gyiorum	0	0	0	0	1	0	1	0
+C7_CEMG_maxbin2_bin.049	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Lampropedia;s__Lampropedia cohaerens	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.1	d__Bacteria;p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium;s__Clostridium sp902785295	1	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.117	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus_A;s__Vagococcus_A lutrae	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.128	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955	1	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.129_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus parafarraginis	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.29_sub	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus;s__Vagococcus fluvialis	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.30	d__Bacteria;p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina	1	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.34	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015	2	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.38	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii	2	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.54	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Ligilactobacillus;s__Ligilactobacillus salivarius	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.74	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus;s__Lacticaseibacillus rhamnosus	0	0	0	0	0	0	0	0
+C7_CEMG_metabat2_bin.85	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900546675	1	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.9	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp900318695	2	0	0	0	0	0	1	0
+C7_CEMG_metabat2_bin.97	d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Arcobacteraceae;g__Aliarcobacter;s__	0	2	1	0	0	0	0	1
+C7_RF_108	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Physcousia;s__Physcousia sp900320435	0	0	0	0	0	0	0	0
+C7_RF_109	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705	0	0	0	0	0	0	0	0
+C7_RF_116	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__Colicola sp017402895	0	0	0	0	0	0	0	0
+C7_RF_35	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__P3;g__Colimorpha;s__Colimorpha sp902783595	1	0	0	0	0	0	1	0
+C7_RF_57	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp002371115	0	0	0	0	0	0	0	0
+C7_RF_73_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318625	0	0	0	0	0	0	0	0
+C7_RF_94	d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Onthomonas;s__Onthomonas sp900314485	0	0	0	0	1	0	1	0
+C7_RF_bin.017	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_101_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium adolescentis	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_118	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_122_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Weimeria;s__Weimeria sp900100095	1	0	0	0	0	0	1	0
+C8_CEMG_concoct_137	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Xanthomonas_B;s__	0	0	1	0	0	0	0	0
+C8_CEMG_concoct_15	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus panis_A	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_18	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_19_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395	0	0	0	0	1	0	1	0
+C8_CEMG_concoct_21	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_C;s__Selenomonas_C bovis	3	1	0	0	0	0	1	1
+C8_CEMG_concoct_30	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D gallinarum	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_42	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas mendocina_C	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_49	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_57	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus;s__Peptoniphilus sp034090345	2	0	0	0	0	0	1	0
+C8_CEMG_concoct_63	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas paralcaligenes	0	0	0	0	0	0	0	0
+C8_CEMG_concoct_98	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini	0	0	0	0	0	0	0	0
+C8_CEMG_maxbin2_bin.036	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus sp003144505	1	1	0	0	1	0	1	1
+C8_CEMG_maxbin2_bin.073_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Tissierellales;f__Tissierellaceae;g__Tissierella_C;s__Tissierella_C simiarum	0	0	0	0	0	0	0	0
+C8_CEMG_maxbin2_bin.085	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium odoratum_A	0	0	0	0	0	0	0	0
+C8_CEMG_maxbin2_bin.104_sub	d__Bacteria;p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435	2	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.10	d__Bacteria;p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio falkowii	1	2	0	0	2	0	1	1
+C8_CEMG_metabat2_bin.102	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium jeikeium_D	0	1	0	0	0	0	0	1
+C8_CEMG_metabat2_bin.104	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium frankenforstense	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.123	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495	0	0	0	0	1	0	1	0
+C8_CEMG_metabat2_bin.124	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.127	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	2	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.134	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans	0	1	0	0	0	0	0	1
+C8_CEMG_metabat2_bin.14	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C	1	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.15	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus parafarraginis	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.17	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015	2	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.23	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__CAJOGH01 sp905233865	2	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.40_sub	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Trueperella;s__Trueperella pyogenes	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.6_sub	d__Bacteria;p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_A;s__Fusobacterium_A varium	3	0	0	0	0	0	1	0
+C8_CEMG_metabat2_bin.78	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Pediococcus;s__Pediococcus acidilactici	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.80_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900109055	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.85	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Pauljensenia;s__	0	0	0	0	0	0	0	0
+C8_CEMG_metabat2_bin.88	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans	0	1	0	0	1	0	1	1
+C8_CEMG_metabat2_bin.98	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__	0	0	0	0	0	0	0	0
+C8_RF_0	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318555	0	0	0	0	0	0	0	0
+C8_RF_32	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705	0	0	0	0	0	0	0	0
+C8_RF_7	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__	1	0	0	0	0	0	1	0
+C8_RF_bin.3	d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA9783;g__UBA3222;s__	0	0	0	0	0	0	0	0
+C9_CEMG_103	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Exercitatus;s__Exercitatus succinogenes	0	1	0	0	0	0	0	1
+C9_CEMG_117_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2810;s__UBA2810 sp900317945	0	0	0	0	0	0	0	0
+C9_CEMG_120	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii	2	0	0	0	0	0	1	0
+C9_CEMG_32	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae	0	0	0	0	0	0	0	0
+C9_CEMG_33	d__Bacteria;p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella sp938010505	2	0	0	0	0	0	1	0
+C9_CEMG_34	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A soli	0	0	0	0	0	0	0	0
+C9_CEMG_46_sub	d__Bacteria;p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__	1	1	0	0	0	0	1	1
+C9_CEMG_48	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__	0	0	0	0	0	0	0	0
+C9_CEMG_49	d__Bacteria;p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans	4	0	0	0	0	0	1	0
+C9_CEMG_5	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides sp050908905	2	0	0	0	0	0	1	0
+C9_CEMG_51	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__	0	1	0	0	0	0	0	1
+C9_CEMG_68	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__	2	0	0	0	0	0	1	0
+C9_CEMG_73	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus parasuis	0	0	0	0	0	0	0	0
+C9_CEMG_99	d__Bacteria;p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis	1	0	0	0	0	0	1	0
+C9_CEMG_bin.002	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Xanthomonas_B;s__	0	1	1	0	0	0	0	1
+C9_CEMG_bin.007	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus vicugnae	0	0	0	0	0	0	0	0
+C9_CEMG_bin.012_sub	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845	0	0	0	0	0	0	0	0
+C9_CEMG_bin.024	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Loigolactobacillus;s__Loigolactobacillus coryniformis	0	0	0	0	0	0	0	0
+C9_CEMG_bin.047_sub	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter populi	0	0	0	0	0	0	0	0
+C9_CEMG_bin.049	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas;s__Pseudomonas aeruginosa	0	0	0	0	0	0	0	0
+C9_CEMG_bin.092_sub	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__FD2005;s__FD2005 sp017392525	1	0	0	0	0	0	1	0
+C9_CEMG_bin.11	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella bryantii	0	0	0	0	0	0	0	0
+C9_CEMG_bin.37	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia;s__Roseburia bovis	2	0	0	0	0	0	1	0
+C9_CEMG_bin.48	d__Bacteria;p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis	3	0	0	0	0	0	1	0
+C9_CEMG_bin.5	d__Bacteria;p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_C;s__Fusobacterium_C necrophorum	2	0	0	0	0	0	1	0
+C9_CEMG_bin.85	d__Bacteria;p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus buchneri	0	0	0	0	0	0	0	0
+C9_CEMG_bin.86	d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C	1	0	0	0	1	0	1	0
+C9_CEMG_bin.97	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni	0	0	0	0	0	0	0	0
+C9_RF_39	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__	0	0	0	0	0	0	0	0
+C9_RF_64	d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides sp900316555	1	0	0	0	0	0	1	0
+C9_RF_68	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318625	0	0	0	0	0	0	0	0
+C9_RF_bin.003	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__	0	0	0	0	0	0	0	0
+C9_RF_bin.018	d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA9783;g__UBA3222;s__	0	0	0	0	0	0	0	0
+C9_RF_bin.3	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2810;s__UBA2810 sp900317945	0	0	0	0	0	0	0	0

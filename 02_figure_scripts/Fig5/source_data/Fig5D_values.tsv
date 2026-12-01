@@ -1,0 +1,5 @@
+tier	n_genomes	n_novel	pct_novel
+All	412	240	58.3
+High-quality >=90%	171	111	64.9
+Near-complete >=95%	142	98	69.0
+Complete 100%	39	31	79.5

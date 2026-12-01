@@ -1,0 +1,414 @@
+"Table S6: Per-genome metabolic-guild and pathway assignments for the 412 dereplicated genomes (366 CEMG-derived; 46 RF-derived). Fibre guilds: >=2 dbCAN marker families per substrate. VFA pathways: route-based call; a product is called when every required enzymatic step of at least one fermentation route is present, each step filled by a DRAM KOfam KO or a Bakta product name (acetate: Pta-AckA; propionate: succinate/methylmalonyl-CoA, acrylate or 1,2-propanediol; butyrate: Thl-Hbd-Crt-Bcd/EtfAB plus Ptb-Buk or butyryl-CoA:acetate CoA-transferase, the latter by DIAMOND); 'VFA routes' lists the complete routes. KOfam-only lower bound (all 412 / CEMG / RF): acetate 181 / 179 / 2, propionate 19 / 19 / 0, butyrate 28 / 28 / 0. Partial WLP: >=30% in gapseq or DRAM. Hydrogenases: HydDB classification (1 = >=1 catalytic subunit).",,,,,,,,,,,,,,,,,,,
+genome_id,origin,gtdb_taxonomy,Cellulose,Hemicellulose,Pectin,Starch,Acetate,Propionate,Butyrate,VFA routes,Partial WLP,[FeFe] H2ase,Ech H2ase,[NiFe] group-1 uptake H2ase,H2 producing,H2 uptake,species_cluster,cluster_size,cluster_novel
+C1_CEMG_concoct_105_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus;s__Lacticaseibacillus rhamnosus,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC033,2,Y
+C1_CEMG_concoct_10_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus panis_A,0,1,0,1,0,0,0,,0,0,0,0,0,0,SC034,2,Y
+C1_CEMG_concoct_116,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Minthosoma;s__Minthosoma sp900318775,1,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC086,1,N
+C1_CEMG_concoct_12,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__UBA2897;s__UBA2897 sp002350105,0,1,1,1,0,0,0,,1,1,0,1,1,1,SC087,1,N
+C1_CEMG_concoct_128,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactiplantibacillus;s__Lactiplantibacillus plantarum,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC035,2,N
+C1_CEMG_concoct_133,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus terrae,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,1,1,1,1,SC088,1,Y
+C1_CEMG_concoct_153,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas thermotolerans,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC089,1,Y
+C1_CEMG_concoct_49,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Rhodococcus;s__Rhodococcus sacchari,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC090,1,Y
+C1_CEMG_concoct_75_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900316625,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,1,0,1,0,SC091,1,N
+C1_CEMG_concoct_80_sub,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Dialisteraceae;g__Dialister;s__Dialister sp900314595,0,0,0,0,0,0,0,,1,0,1,0,1,0,SC092,1,N
+C1_CEMG_concoct_84,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides pyogenes,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC036,2,Y
+C1_CEMG_concoct_98,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Klebsiella;s__Klebsiella pneumoniae,0,1,0,1,0,0,0,,0,0,1,0,1,0,SC093,1,Y
+C1_CEMG_maxbin2_bin.018_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC013,3,Y
+C1_CEMG_maxbin2_bin.022,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A sp000686945,0,1,0,1,0,0,0,,1,1,1,1,1,1,SC094,1,N
+C1_CEMG_maxbin2_bin.025_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC014,3,Y
+C1_CEMG_maxbin2_bin.101_sub,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella sp938010505,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC037,2,Y
+C1_CEMG_maxbin2_bin.102,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Anaerovibrio;s__Anaerovibrio lipolyticus_A,0,0,0,1,0,0,0,,0,1,1,0,1,0,SC038,2,N
+C1_CEMG_maxbin2_bin.109_sub,CEMG,p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC015,3,N
+C1_CEMG_maxbin2_bin.120_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316565,1,1,1,1,0,0,0,,1,0,0,0,0,0,SC095,1,N
+C1_CEMG_maxbin2_bin.129,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_L;s__Olsenella_L kribbiana,0,0,1,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC096,1,N
+C1_CEMG_maxbin2_bin.131,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900317915,0,1,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,1,0,1,0,SC039,2,N
+C1_CEMG_metabat2_bin.107,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYFJ01;s__JAAYFJ01 sp964344295,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC097,1,Y
+C1_CEMG_metabat2_bin.116_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC098,1,Y
+C1_CEMG_metabat2_bin.124,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900539765,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC016,3,Y
+C1_CEMG_metabat2_bin.129,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__UBA2897;s__UBA2897 sp900315155,0,1,1,1,0,0,0,,1,1,0,1,1,1,SC099,1,N
+C1_CEMG_metabat2_bin.139,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185,0,1,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC017,3,N
+C1_CEMG_metabat2_bin.141_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium neomassiliense,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC040,2,Y
+C1_CEMG_metabat2_bin.18_sub,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A sp000702005,0,0,0,1,0,1,0,propionate:succinate,1,0,1,1,1,1,SC100,1,N
+C1_CEMG_metabat2_bin.20,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC101,1,Y
+C1_CEMG_metabat2_bin.3,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__,1,1,0,1,0,0,0,,1,0,0,0,0,0,SC102,1,N
+C1_CEMG_metabat2_bin.31_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Helcococcus;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC103,1,Y
+C1_CEMG_metabat2_bin.33,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Vibrio;s__Vibrio cincinnatiensis_A,1,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC104,1,Y
+C1_CEMG_metabat2_bin.39_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus sp944327175,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC105,1,Y
+C1_CEMG_metabat2_bin.49,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A levii,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC106,1,Y
+C1_CEMG_metabat2_bin.68,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Hydrogenophaga;s__Hydrogenophaga sp028698005,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC107,1,Y
+C1_CEMG_metabat2_bin.75,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter sp012371325,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC108,1,Y
+C1_CEMG_metabat2_bin.77,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella pyruvativorans,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC109,1,N
+C1_CEMG_metabat2_bin.82,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Muribaculaceae;g__Sodaliphilus;s__Sodaliphilus pleomorphus,1,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC110,1,N
+C1_CEMG_metabat2_bin.97,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Hydrogenophaga;s__,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC111,1,Y
+C2_CEMG_concoct_0,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C,0,1,1,1,1,0,0,acetate:pta_ackA,0,1,1,0,1,0,SC005,4,N
+C2_CEMG_concoct_110_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus henryi,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC042,2,N
+C2_CEMG_concoct_112_sub,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_F;s__Clostridium_F botulinum_A,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,1,1,1,SC043,2,Y
+C2_CEMG_concoct_114,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas_A;s__Dysgonomonas_A capnocytophagoides,1,1,1,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,0,0,0,0,0,SC113,1,Y
+C2_CEMG_concoct_118,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans,0,0,0,0,0,0,0,,0,0,1,1,1,1,SC002,5,N
+C2_CEMG_concoct_125,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__Lachnocurva sp900317915,0,1,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC039,2,N
+C2_CEMG_concoct_127_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC001,7,N
+C2_CEMG_concoct_140,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395,0,1,0,1,0,0,0,,1,0,1,0,1,0,SC006,4,N
+C2_CEMG_concoct_154_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC114,1,Y
+C2_CEMG_concoct_160_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Lampropedia;s__,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC115,1,Y
+C2_CEMG_concoct_177_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Massilibacteroides;s__Massilibacteroides sp023429375,0,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,0,0,0,0,0,SC044,2,Y
+C2_CEMG_concoct_18_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium neomassiliense,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC040,2,Y
+C2_CEMG_concoct_195,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_B;s__Clostridium_B tyrobutyricum,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC116,1,Y
+C2_CEMG_concoct_196_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_G;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC117,1,Y
+C2_CEMG_concoct_199_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC118,1,Y
+C2_CEMG_concoct_201_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC019,3,N
+C2_CEMG_concoct_29_sub,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__,0,0,0,1,0,0,0,,1,0,1,0,1,0,SC020,3,Y
+C2_CEMG_concoct_2_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Citrobacter_A;s__Citrobacter_A farmeri,1,0,1,1,1,1,0,acetate:pta_ackA; propionate:propanediol,1,0,1,1,1,1,SC119,1,Y
+C2_CEMG_concoct_35,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella rodentium,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:succinate;propanediol,1,1,0,1,1,1,SC045,2,Y
+C2_CEMG_concoct_43_sub,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC007,4,Y
+C2_CEMG_concoct_44,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D innesii,0,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC120,1,N
+C2_CEMG_concoct_50_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas kerstersii,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC046,2,Y
+C2_CEMG_concoct_52_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp900114405,1,1,1,1,0,0,1,butyrate:ptb_buk,1,1,0,0,1,0,SC047,2,N
+C2_CEMG_concoct_54_sub,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__S5-A14a;s__,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC121,1,Y
+C2_CEMG_concoct_59,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp002007235,0,1,1,1,0,0,0,,1,1,0,0,1,0,SC048,2,Y
+C2_CEMG_concoct_77,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Aerococcaceae;g__Eremococcus;s__Eremococcus coleocola,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC049,2,Y
+C2_CEMG_concoct_8,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185,1,1,0,1,0,0,0,,0,0,0,0,0,0,SC017,3,N
+C2_CEMG_maxbin2_bin.013,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium vitaeruminis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC122,1,N
+C2_CEMG_maxbin2_bin.017_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC021,3,N
+C2_CEMG_maxbin2_bin.029,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans,0,0,0,1,0,0,0,,1,1,1,1,1,1,SC003,5,mixed
+C2_CEMG_maxbin2_bin.049_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__,1,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC123,1,Y
+C2_CEMG_maxbin2_bin.050,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella ruminicola,1,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC050,2,N
+C2_CEMG_maxbin2_bin.057_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__Succinivibrio;s__Succinivibrio sp900317105,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC051,2,N
+C2_CEMG_maxbin2_bin.082,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_A;s__Enterococcus_A gilvus,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC124,1,Y
+C2_CEMG_maxbin2_bin.089_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC022,3,N
+C2_CEMG_maxbin2_bin.091_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655,1,1,0,1,0,0,0,,0,0,0,0,0,0,SC008,4,Y
+C2_CEMG_maxbin2_bin.092_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A somerae,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC125,1,Y
+C2_CEMG_maxbin2_bin.094_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas;s__Dysgonomonas gadei,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC126,1,Y
+C2_CEMG_maxbin2_bin.118,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter piscicola_A,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC127,1,Y
+C2_CEMG_maxbin2_bin.129,CEMG,p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Arcobacteraceae;g__Aliarcobacter;s__Aliarcobacter skirrowii,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,1,0,1,SC128,1,Y
+C2_CEMG_maxbin2_bin.152,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Stenotrophomonas;s__,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC129,1,Y
+C2_CEMG_metabat2_bin.10,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium globosum,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC130,1,N
+C2_CEMG_metabat2_bin.107,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-411;s__CAG-411 sp902786205,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC131,1,N
+C2_CEMG_metabat2_bin.117_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__CAG-791 sp900317555,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,0,1,0,0,1,0,SC052,2,N
+C2_CEMG_metabat2_bin.149,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__JAAYQA01 sp945910665,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC013,3,Y
+C2_CEMG_metabat2_bin.156_sub,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium;s__Clostridium sp902785295,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,0,1,0,0,1,0,SC053,2,N
+C2_CEMG_metabat2_bin.162_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC009,4,Y
+C2_CEMG_metabat2_bin.33,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus ingluviei,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC132,1,Y
+C2_CEMG_metabat2_bin.53,CEMG,p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC015,3,N
+C2_CEMG_metabat2_bin.54,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__JAEWGM01;s__JAEWGM01 sp023388315,1,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,0,1,0,0,1,0,SC054,2,Y
+C2_CEMG_metabat2_bin.59,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella sp000688015,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC055,2,N
+C2_CEMG_metabat2_bin.76,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Amphibacillaceae;g__Virgibacillus;s__Virgibacillus proomii,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk;but,1,0,0,0,0,0,SC133,1,Y
+C2_CEMG_metabat2_bin.8,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC134,1,Y
+C2_CEMG_metabat2_bin.85,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium phoceense_A,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC135,1,N
+C2_CEMG_metabat2_bin.88,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp945873145,1,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC136,1,Y
+C2_CEMG_metabat2_bin.89,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Natronincolaceae;g__;s__,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC137,1,Y
+C2_CEMG_metabat2_bin.91,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC010,4,Y
+C3_CEMG_concoct_109,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC011,4,N
+C3_CEMG_concoct_110_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp943908415,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,0,1,0,0,1,0,SC143,1,Y
+C3_CEMG_concoct_111_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Pseudobutyrivibrio;s__Pseudobutyrivibrio sp024681435,0,1,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,0,1,0,1,0,SC144,1,Y
+C3_CEMG_concoct_113_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus_A;s__Vagococcus_A lutrae,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC056,2,Y
+C3_CEMG_concoct_118,CEMG,p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides bovis,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC024,3,N
+C3_CEMG_concoct_12,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans,0,0,0,1,0,1,0,propionate:succinate,0,0,1,1,1,1,SC003,5,mixed
+C3_CEMG_concoct_127_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C,1,1,1,1,1,0,0,acetate:pta_ackA,0,1,1,0,1,0,SC005,4,N
+C3_CEMG_concoct_148,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus paralicheniformis,1,1,1,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,0,0,0,0,0,SC145,1,Y
+C3_CEMG_concoct_166_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC057,2,Y
+C3_CEMG_concoct_170,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Aerococcaceae;g__Eremococcus;s__Eremococcus coleocola,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC049,2,Y
+C3_CEMG_concoct_17_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__Succinivibrio;s__Succinivibrio sp900317105,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC051,2,N
+C3_CEMG_concoct_190,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__CAG-791 sp900317555,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,1,0,1,0,SC052,2,N
+C3_CEMG_concoct_3,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Tractidigestivibacter;s__Tractidigestivibacter sp900548775,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC146,1,N
+C3_CEMG_concoct_32,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC001,7,N
+C3_CEMG_concoct_33,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_E;s__,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,0,1,0,0,1,0,SC147,1,Y
+C3_CEMG_concoct_42,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC019,3,N
+C3_CEMG_concoct_5_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides uniformis,1,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC148,1,N
+C3_CEMG_concoct_74,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC149,1,Y
+C3_CEMG_concoct_75_sub,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Dialisteraceae;g__Allisonella;s__Allisonella histaminiformans,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC150,1,N
+C3_CEMG_concoct_89_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans,0,0,0,0,0,0,0,,0,0,1,0,1,0,SC002,5,N
+C3_CEMG_maxbin2_bin.001,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas kerstersii,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC046,2,Y
+C3_CEMG_maxbin2_bin.004,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Comamonas;s__Comamonas sp947306475,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC151,1,Y
+C3_CEMG_maxbin2_bin.006,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Exercitatus;s__Exercitatus varius,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,1,1,1,1,SC152,1,Y
+C3_CEMG_maxbin2_bin.016,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC058,2,Y
+C3_CEMG_maxbin2_bin.018_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC025,3,Y
+C3_CEMG_maxbin2_bin.029,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium merycicum,1,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC153,1,N
+C3_CEMG_maxbin2_bin.030_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__Peptoniphilus_A olsenii,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC059,2,Y
+C3_CEMG_maxbin2_bin.039_sub,CEMG,p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Campylobacteraceae;g__Campylobacter_B;s__,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,0,1,1,1,SC154,1,Y
+C3_CEMG_maxbin2_bin.041_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium hindlerae,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC155,1,Y
+C3_CEMG_maxbin2_bin.046,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Massilibacteroides;s__Massilibacteroides sp023429375,0,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,0,0,0,0,0,SC044,2,Y
+C3_CEMG_maxbin2_bin.052_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp002007235,0,1,1,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC048,2,Y
+C3_CEMG_maxbin2_bin.080_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus;s__Vagococcus carniphilus,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:propanediol,1,0,0,0,0,0,SC156,1,Y
+C3_CEMG_maxbin2_bin.092,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus orisratti,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC157,1,Y
+C3_CEMG_maxbin2_bin.114,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp036570325,1,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC158,1,Y
+C3_CEMG_maxbin2_bin.119_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900546675,0,0,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC016,3,Y
+C3_CEMG_metabat2_bin.105,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Proteiniphilum;s__Proteiniphilum saccharofermentans,1,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC159,1,N
+C3_CEMG_metabat2_bin.140,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_G;s__Clostridium_G tetani,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC160,1,Y
+C3_CEMG_metabat2_bin.23_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC026,3,Y
+C3_CEMG_metabat2_bin.33_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Petrimonas;s__Petrimonas mucosa,0,1,1,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC161,1,N
+C3_CEMG_metabat2_bin.71_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495,1,1,1,1,0,0,0,,0,0,1,0,1,0,SC012,4,Y
+C3_CEMG_metabat2_bin.87,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Petrimonas;s__,1,1,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC162,1,Y
+C3_CEMG_metabat2_bin.97_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAJMZJ01;s__JAJMZJ01 sp021012875,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC163,1,Y
+C4_CEMG_concoct_102_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__CAJOGH01 sp905233865,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC027,3,Y
+C4_CEMG_concoct_109_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp022770135,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,0,1,0,0,1,0,SC062,2,Y
+C4_CEMG_concoct_112,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395,1,1,0,1,1,0,0,acetate:pta_ackA,1,0,1,0,1,0,SC006,4,N
+C4_CEMG_concoct_114,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC022,3,N
+C4_CEMG_concoct_129,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC009,4,Y
+C4_CEMG_concoct_13,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Atopobium;s__Atopobium sp034113385,0,0,0,0,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC168,1,Y
+C4_CEMG_concoct_131,CEMG,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC028,3,N
+C4_CEMG_concoct_14,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus henryi,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC042,2,N
+C4_CEMG_concoct_141_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC010,4,Y
+C4_CEMG_concoct_150_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio hungatei,1,1,1,1,1,0,0,acetate:pta_ackA,1,0,1,0,1,0,SC169,1,Y
+C4_CEMG_concoct_15_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__Peptoniphilus_A olsenii,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC059,2,Y
+C4_CEMG_concoct_179,CEMG,p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Mesorhizobium;s__Mesorhizobium lusatiense,1,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC170,1,Y
+C4_CEMG_concoct_1_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC021,3,N
+C4_CEMG_concoct_25_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnocurva;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC171,1,Y
+C4_CEMG_concoct_31_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans,0,0,0,0,0,0,0,,1,0,1,1,1,1,SC002,5,N
+C4_CEMG_concoct_45_sub,CEMG,p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Campylobacteraceae;g__Campylobacter_B;s__Campylobacter_B sp017469645,0,0,0,0,0,0,0,,0,0,1,1,1,1,SC172,1,Y
+C4_CEMG_concoct_49_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056685,1,1,1,1,0,0,0,,1,1,1,0,1,0,SC173,1,N
+C4_CEMG_concoct_50_sub,CEMG,p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii,0,0,0,1,0,0,0,,1,0,1,1,1,1,SC029,3,Y
+C4_CEMG_concoct_64,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lacrimispora;s__Lacrimispora xylanolytica,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,1,0,1,0,SC063,2,Y
+C4_CEMG_concoct_67_sub,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis,0,1,0,1,0,0,0,,1,1,0,0,1,0,SC030,3,N
+C4_CEMG_concoct_7,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus licheniformis,1,1,1,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,0,0,0,0,0,SC064,2,N
+C4_CEMG_concoct_75,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp002391185,1,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC017,3,N
+C4_CEMG_concoct_79_sub,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Cytobacillaceae;g__Niallia;s__Niallia circulans_A,0,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC174,1,Y
+C4_CEMG_concoct_81,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp946404845,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC175,1,Y
+C4_CEMG_concoct_89_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Aedoeadaptatus;s__,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC065,2,Y
+C4_CEMG_concoct_9,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC001,7,N
+C4_CEMG_concoct_94,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus mirabilis,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,1,1,1,1,SC176,1,N
+C4_CEMG_maxbin2_bin.001,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus equinus,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC177,1,N
+C4_CEMG_maxbin2_bin.003,CEMG,p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Weeksellaceae;g__Daejeonia;s__Daejeonia sp002484105,0,1,0,1,0,0,0,,1,0,0,1,0,1,SC178,1,Y
+C4_CEMG_maxbin2_bin.016,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Anaerovibrio;s__Anaerovibrio lipolyticus_A,0,0,0,1,0,1,0,propionate:succinate,0,1,1,0,1,0,SC038,2,N
+C4_CEMG_maxbin2_bin.030,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium nuruki,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC179,1,Y
+C4_CEMG_maxbin2_bin.076,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium ruminantium,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC180,1,N
+C4_CEMG_maxbin2_bin.110_sub,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC011,4,N
+C4_CEMG_maxbin2_bin.111_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides sp050908905,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,0,1,0,0,1,0,SC066,2,Y
+C4_CEMG_maxbin2_bin.116_sub,CEMG,p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Pseudochrobactrum;s__Pseudochrobactrum asaccharolyticum_A,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC181,1,Y
+C4_CEMG_maxbin2_bin.117,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Thiopseudomonas;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC182,1,Y
+C4_CEMG_maxbin2_bin.122,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Filifactoraceae;g__Filifactor;s__Filifactor villosus,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC183,1,Y
+C4_CEMG_maxbin2_bin.137,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sp012735335,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC184,1,Y
+C4_CEMG_maxbin2_bin.139,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp002007215,0,0,0,0,0,0,0,,0,1,1,0,1,0,SC185,1,Y
+C4_CEMG_maxbin2_bin.140,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas formosensis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC186,1,Y
+C4_CEMG_metabat2_bin.13,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Oligella;s__,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC187,1,Y
+C4_CEMG_metabat2_bin.141,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495,1,1,1,1,0,0,0,,1,0,1,0,1,0,SC012,4,Y
+C4_CEMG_metabat2_bin.41_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp943914475,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,0,1,0,0,1,0,SC188,1,Y
+C4_CEMG_metabat2_bin.50,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnospira;s__Lachnospira multipara,0,0,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC189,1,N
+C4_CEMG_metabat2_bin.6,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC067,2,Y
+C4_CEMG_metabat2_bin.66,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus buchneri,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC068,2,N
+C4_CEMG_metabat2_bin.73,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium sp012838715,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC190,1,Y
+C4_CEMG_metabat2_bin.76_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Leucobacter;s__Leucobacter sp050175655,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC191,1,Y
+C4_CEMG_metabat2_bin.81_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Brevibacteriaceae;g__Brevibacterium;s__Brevibacterium gallinarum,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC192,1,Y
+C5_CEMG_concoct_113,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus;s__Peptoniphilus indolicus,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC069,2,Y
+C5_CEMG_concoct_115,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Serpens;s__Serpens flexibilis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC194,1,Y
+C5_CEMG_concoct_116_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395,1,1,0,1,1,0,0,acetate:pta_ackA,0,0,1,0,1,0,SC006,4,N
+C5_CEMG_concoct_118_sub,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_C;s__Selenomonas_C bovis,0,0,0,1,0,0,0,,1,1,0,1,1,1,SC070,2,N
+C5_CEMG_concoct_122,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus gallolyticus,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC195,1,N
+C5_CEMG_concoct_130,CEMG,p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii,0,0,0,1,0,0,0,,0,0,1,1,1,1,SC029,3,Y
+C5_CEMG_concoct_147,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Escherichia;s__Escherichia coli,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:propanediol,1,0,1,1,1,1,SC196,1,N
+C5_CEMG_concoct_25_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC010,4,Y
+C5_CEMG_concoct_29,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae,0,1,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC031,3,N
+C5_CEMG_concoct_30,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Aminicella;s__Aminicella sp000688015,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC055,2,N
+C5_CEMG_concoct_59,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus licheniformis,1,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC064,2,N
+C5_CEMG_concoct_62_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp900114405,1,1,1,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC047,2,N
+C5_CEMG_concoct_70,CEMG,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC028,3,N
+C5_CEMG_concoct_72,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Pseudobutyrivibrio;s__Pseudobutyrivibrio ruminis,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC197,1,N
+C5_CEMG_concoct_73,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans,0,0,0,1,0,0,0,,0,0,1,1,1,1,SC003,5,mixed
+C5_CEMG_concoct_79,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC007,4,Y
+C5_CEMG_concoct_8,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC001,7,N
+C5_CEMG_maxbin2_bin.022_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella ruminicola,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC050,2,N
+C5_CEMG_maxbin2_bin.026_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Clostridium_R;s__Clostridium_R aminophilum,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC021,3,N
+C5_CEMG_maxbin2_bin.028_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium nuruki,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC198,1,Y
+C5_CEMG_maxbin2_bin.034,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Basfia;s__Basfia succiniciproducens,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC199,1,N
+C5_CEMG_maxbin2_bin.042_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC071,2,Y
+C5_CEMG_maxbin2_bin.094_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Aedoeadaptatus;s__,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC065,2,Y
+C5_CEMG_maxbin2_bin.100,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Advenella;s__Advenella alkanexedens,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC200,1,Y
+C5_CEMG_maxbin2_bin.103,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lacrimispora;s__Lacrimispora xylanolytica,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,1,0,1,0,SC063,2,Y
+C5_CEMG_metabat2_bin.104,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides pyogenes,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,0,1,0,0,1,0,SC036,2,Y
+C5_CEMG_metabat2_bin.105_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495,1,1,1,1,0,0,0,,0,0,1,0,1,0,SC012,4,Y
+C5_CEMG_metabat2_bin.15,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp002007215,0,0,0,0,0,0,0,,1,1,1,0,1,0,SC201,1,Y
+C5_CEMG_metabat2_bin.21,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Anaerococcus;s__Anaerococcus sp022770135,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,0,1,0,0,1,0,SC062,2,Y
+C5_CEMG_metabat2_bin.24,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus amylovorus,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC072,2,N
+C5_CEMG_metabat2_bin.35,CEMG,p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides bovis,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC024,3,N
+C5_CEMG_metabat2_bin.40,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015,0,1,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC032,3,N
+C5_CEMG_metabat2_bin.44_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Dysgonomonas;s__Dysgonomonas mossii,1,1,0,1,0,0,0,,1,0,0,0,0,0,SC202,1,Y
+C5_CEMG_metabat2_bin.9,CEMG,p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Sharpea;s__Sharpea azabuensis,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC073,2,N
+C5_CEMG_metabat2_bin.92,CEMG,p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_C;s__Fusobacterium_C necrophorum,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:acrylate,1,1,0,0,1,0,SC074,2,N
+C5_CEMG_metabat2_bin.99,CEMG,p__Bacillota;c__Clostridia;o__Saccharofermentanales;f__DTU023;g__SFGY01;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC075,2,Y
+C6_CEMG_concoct_10,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas xiamenensis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC206,1,Y
+C6_CEMG_concoct_101,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__JAAYQA01 sp945910665,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC013,3,Y
+C6_CEMG_concoct_13,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas berkeleyensis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC207,1,Y
+C6_CEMG_concoct_130,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC208,1,Y
+C6_CEMG_concoct_150,CEMG,p__Actinomycetota;c__Actinomycetes;o__Propionibacteriales;f__Propionibacteriaceae;g__Propionibacterium;s__Propionibacterium australiense,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC209,1,Y
+C6_CEMG_concoct_152,CEMG,p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus pumilus,1,1,1,0,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,0,0,0,0,0,SC210,1,Y
+C6_CEMG_concoct_156_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC026,3,Y
+C6_CEMG_concoct_159,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Lachnotalea;s__Lachnotalea soehngenii,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC211,1,Y
+C6_CEMG_concoct_17_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC212,1,Y
+C6_CEMG_concoct_52,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella rodentium,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,1,1,1,SC045,2,Y
+C6_CEMG_concoct_59,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Paracandidimonas;s__,0,0,0,0,0,0,0,,1,0,1,0,1,0,SC213,1,Y
+C6_CEMG_concoct_63,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC077,2,Y
+C6_CEMG_concoct_66,CEMG,p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio legallii,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,1,1,1,1,SC029,3,Y
+C6_CEMG_concoct_70,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__Proteiniphilum;s__Proteiniphilum acetatigenes,1,1,1,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC214,1,N
+C6_CEMG_concoct_80,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC001,7,N
+C6_CEMG_concoct_87,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAAYQA01;s__,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC215,1,Y
+C6_CEMG_concoct_90,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Trueperella;s__Trueperella sp964344395,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC216,1,Y
+C6_CEMG_maxbin2_bin.014,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,0,0,0,0,0,SC025,3,Y
+C6_CEMG_maxbin2_bin.021,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Cardiobacteriales;f__Wohlfahrtiimonadaceae;g__CALZBJ01;s__CALZBJ01 sp012513365,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC217,1,Y
+C6_CEMG_maxbin2_bin.029,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC057,2,Y
+C6_CEMG_maxbin2_bin.059,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Ligilactobacillus;s__Ligilactobacillus ruminis,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC218,1,N
+C6_CEMG_maxbin2_bin.064,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Pauljensenia;s__Pauljensenia hyovaginalis,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC219,1,Y
+C6_CEMG_maxbin2_bin.069,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC009,4,Y
+C6_CEMG_maxbin2_bin.076_sub,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans,0,1,0,1,0,0,0,,0,0,1,1,1,1,SC002,5,N
+C6_CEMG_maxbin2_bin.102,CEMG,p__Bacillota;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Fontibacillus;s__Fontibacillus aceti,1,0,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC220,1,Y
+C6_CEMG_maxbin2_bin.106,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC221,1,Y
+C6_CEMG_maxbin2_bin.115,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Kerstersia;s__Kerstersia gyiorum,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,1,0,1,0,SC078,2,Y
+C6_CEMG_maxbin2_bin.118_sub,CEMG,p__Bacillota;c__Bacilli;o__Bacillales_A;f__Planococcaceae;g__Solibacillus;s__Solibacillus silvestris,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC222,1,Y
+C6_CEMG_maxbin2_bin.120_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D gallinarum,0,1,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC079,2,N
+C6_CEMG_maxbin2_bin.143_sub,CEMG,p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Sharpea;s__Sharpea azabuensis,0,1,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC073,2,N
+C6_CEMG_metabat2_bin.10,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__JAEXCD01;s__JAEXCD01 sp023393715,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,0,0,0,0,0,SC223,1,Y
+C6_CEMG_metabat2_bin.101,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC030,3,N
+C6_CEMG_metabat2_bin.103_sub,CEMG,p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Mesorhizobium;s__Mesorhizobium sp022833215,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC224,1,Y
+C6_CEMG_metabat2_bin.106_sub,CEMG,p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__,0,0,1,1,0,0,0,,1,0,0,0,0,0,SC024,3,N
+C6_CEMG_metabat2_bin.111,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__MR-S7;s__MR-S7 sp000400995,1,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC225,1,Y
+C6_CEMG_metabat2_bin.119,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Dysgonomonadaceae;g__JAEWGM01;s__JAEWGM01 sp023388315,0,1,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC054,2,Y
+C6_CEMG_metabat2_bin.12_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,0,0,0,0,0,SC014,3,Y
+C6_CEMG_metabat2_bin.131,CEMG,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus sp900315205,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC226,1,N
+C6_CEMG_metabat2_bin.137,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans,0,0,0,0,0,0,0,,0,0,0,1,0,1,SC003,5,mixed
+C6_CEMG_metabat2_bin.150,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__;s__,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC067,2,Y
+C6_CEMG_metabat2_bin.153,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__;s__,0,0,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC227,1,Y
+C6_CEMG_metabat2_bin.159,CEMG,p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC228,1,Y
+C6_CEMG_metabat2_bin.20_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC008,4,Y
+C6_CEMG_metabat2_bin.31,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC229,1,Y
+C6_CEMG_metabat2_bin.56,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC011,4,N
+C6_CEMG_metabat2_bin.60,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__,0,0,0,1,0,0,0,,1,0,1,0,1,0,SC020,3,Y
+C6_CEMG_metabat2_bin.69,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Stenotrophomonas;s__Stenotrophomonas acidaminiphila_A,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC230,1,Y
+C6_CEMG_metabat2_bin.85,CEMG,p__Bacillota;c__Clostridia;o__Saccharofermentanales;f__DTU023;g__SFGY01;s__,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC075,2,Y
+C6_CEMG_metabat2_bin.88,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_F;s__Clostridium_F botulinum_A,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC043,2,Y
+C6_CEMG_metabat2_bin.94,CEMG,p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium odoratum_A,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC080,2,Y
+C6_CEMG_metabat2_bin.99_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella bryantii,0,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC081,2,N
+C7_CEMG_concoct_117,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactobacillus;s__Lactobacillus amylovorus,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC072,2,N
+C7_CEMG_concoct_12,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus_A;s__,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC071,2,Y
+C7_CEMG_concoct_120,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902792635,1,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC231,1,N
+C7_CEMG_concoct_134_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_F;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC232,1,Y
+C7_CEMG_concoct_143,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC233,1,Y
+C7_CEMG_concoct_27_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Kosakonia;s__Kosakonia cowanii,0,0,1,1,0,0,0,,0,0,0,0,0,0,SC234,1,Y
+C7_CEMG_concoct_63,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Neofamilia;s__,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC009,4,Y
+C7_CEMG_concoct_64,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella parvula_B,0,0,0,0,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,1,1,1,SC235,1,Y
+C7_CEMG_concoct_87,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC008,4,Y
+C7_CEMG_concoct_90,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J umbonata_A,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC236,1,N
+C7_CEMG_concoct_96,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Weimeria;s__Weimeria sp902803645,0,1,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC237,1,N
+C7_CEMG_maxbin2_bin.037,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__Selenomonas_A caprae,0,0,0,1,0,1,0,propionate:succinate,1,1,1,1,1,1,SC238,1,N
+C7_CEMG_maxbin2_bin.039_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lactiplantibacillus;s__Lactiplantibacillus plantarum,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC035,2,N
+C7_CEMG_maxbin2_bin.044_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_B;g__Kerstersia;s__Kerstersia gyiorum,0,0,0,0,0,0,0,,0,0,1,0,1,0,SC078,2,Y
+C7_CEMG_maxbin2_bin.049,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Lampropedia;s__Lampropedia cohaerens,0,0,0,0,0,0,0,,1,0,0,0,0,0,SC239,1,Y
+C7_CEMG_metabat2_bin.1,CEMG,p__Bacillota;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium;s__Clostridium sp902785295,0,0,0,1,1,0,1,acetate:pta_ackA; butyrate:ptb_buk,1,1,0,0,1,0,SC053,2,N
+C7_CEMG_metabat2_bin.117,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus_A;s__Vagococcus_A lutrae,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC056,2,Y
+C7_CEMG_metabat2_bin.128,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Parafannyhessea;s__Parafannyhessea sp902761955,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC019,3,N
+C7_CEMG_metabat2_bin.129_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus parafarraginis,0,1,0,1,0,0,0,,1,0,0,0,0,0,SC240,1,Y
+C7_CEMG_metabat2_bin.29_sub,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Vagococcaceae;g__Vagococcus;s__Vagococcus fluvialis,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC241,1,Y
+C7_CEMG_metabat2_bin.30,CEMG,p__Bacillota_I;c__Bacilli_A;o__Erysipelotrichales;f__Coprobacillaceae;g__Kandleria;s__Kandleria vitulina,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC015,3,N
+C7_CEMG_metabat2_bin.34,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015,0,1,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC032,3,N
+C7_CEMG_metabat2_bin.38,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC007,4,Y
+C7_CEMG_metabat2_bin.54,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Ligilactobacillus;s__Ligilactobacillus salivarius,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC242,1,Y
+C7_CEMG_metabat2_bin.74,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lacticaseibacillus;s__Lacticaseibacillus rhamnosus,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC033,2,Y
+C7_CEMG_metabat2_bin.85,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas;s__Porphyromonas sp900546675,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,1,1,0,0,1,0,SC016,3,Y
+C7_CEMG_metabat2_bin.9,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Oribacterium;s__Oribacterium sp900318695,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC243,1,N
+C7_CEMG_metabat2_bin.97,CEMG,p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Arcobacteraceae;g__Aliarcobacter;s__,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,1,0,1,SC244,1,Y
+C8_CEMG_concoct_101_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Bifidobacteriaceae;g__Bifidobacterium;s__Bifidobacterium adolescentis,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC251,1,N
+C8_CEMG_concoct_118,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Bowdeniella;s__Bowdeniella massiliensis,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC022,3,N
+C8_CEMG_concoct_122_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Weimeria;s__Weimeria sp900100095,0,1,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC252,1,N
+C8_CEMG_concoct_137,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Xanthomonas_B;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC083,2,Y
+C8_CEMG_concoct_15,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus panis_A,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC034,2,Y
+C8_CEMG_concoct_18,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Gleimia;s__Gleimia sp012837655,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC008,4,Y
+C8_CEMG_concoct_19_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__XBD2001;s__XBD2001 sp900116395,0,1,0,1,0,0,0,,1,0,1,0,1,0,SC006,4,N
+C8_CEMG_concoct_21,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_C;s__Selenomonas_C bovis,0,0,0,1,0,1,0,propionate:succinate,1,1,0,1,1,1,SC070,2,N
+C8_CEMG_concoct_30,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_D;s__Enterococcus_D gallinarum,0,1,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC079,2,N
+C8_CEMG_concoct_42,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas mendocina_C,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC253,1,Y
+C8_CEMG_concoct_49,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Porphyromonadaceae;g__Porphyromonas_A;s__Porphyromonas_A sp030434245,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC014,3,Y
+C8_CEMG_concoct_57,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Peptoniphilaceae;g__Peptoniphilus;s__Peptoniphilus sp034090345,0,0,0,0,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC069,2,Y
+C8_CEMG_concoct_63,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas paralcaligenes,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC254,1,Y
+C8_CEMG_concoct_98,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Liquorilactobacillus;s__Liquorilactobacillus vini,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC010,4,Y
+C8_CEMG_maxbin2_bin.036,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Proteus;s__Proteus sp003144505,0,0,0,0,1,0,0,acetate:pta_ackA,1,1,1,1,1,1,SC255,1,Y
+C8_CEMG_maxbin2_bin.073_sub,CEMG,p__Bacillota;c__Clostridia;o__Tissierellales;f__Tissierellaceae;g__Tissierella_C;s__Tissierella_C simiarum,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC256,1,Y
+C8_CEMG_maxbin2_bin.085,CEMG,p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium odoratum_A,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC080,2,Y
+C8_CEMG_maxbin2_bin.104_sub,CEMG,p__Synergistota;c__Synergistia;o__Synergistales;f__Dethiosulfovibrionaceae;g__Pyramidobacter;s__Pyramidobacter sp964509435,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC011,4,N
+C8_CEMG_metabat2_bin.10,CEMG,p__Desulfobacterota;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Desulfovibrio;s__Desulfovibrio falkowii,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,1,1,1,1,SC257,1,N
+C8_CEMG_metabat2_bin.102,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium jeikeium_D,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC258,1,Y
+C8_CEMG_metabat2_bin.104,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__Corynebacterium frankenforstense,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC259,1,Y
+C8_CEMG_metabat2_bin.123,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio sp015056495,1,1,1,1,0,0,0,,0,0,1,0,1,0,SC012,4,Y
+C8_CEMG_metabat2_bin.124,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC031,3,N
+C8_CEMG_metabat2_bin.127,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC001,7,N
+C8_CEMG_metabat2_bin.134,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Schwartzia;s__Schwartzia succinivorans,0,0,0,1,0,1,0,propionate:succinate,0,0,0,1,0,1,SC003,5,mixed
+C8_CEMG_metabat2_bin.14,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C,1,1,1,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC005,4,N
+C8_CEMG_metabat2_bin.15,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus parafarraginis,0,1,0,0,0,0,0,,0,0,0,0,0,0,SC260,1,Y
+C8_CEMG_metabat2_bin.17,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__NK4A144;s__NK4A144 sp000746015,0,1,0,1,0,0,0,,1,1,0,0,1,0,SC032,3,N
+C8_CEMG_metabat2_bin.23,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__CAJOGH01 sp905233865,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC027,3,Y
+C8_CEMG_metabat2_bin.40_sub,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Trueperella;s__Trueperella pyogenes,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC261,1,Y
+C8_CEMG_metabat2_bin.6_sub,CEMG,p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_A;s__Fusobacterium_A varium,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:propanediol,1,1,0,0,1,0,SC262,1,Y
+C8_CEMG_metabat2_bin.78,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Pediococcus;s__Pediococcus acidilactici,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC263,1,N
+C8_CEMG_metabat2_bin.80_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900109055,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC264,1,N
+C8_CEMG_metabat2_bin.85,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Actinomycetaceae;g__Pauljensenia;s__,0,1,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC265,1,Y
+C8_CEMG_metabat2_bin.88,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Eggerthellaceae;g__Denitrobacterium;s__Denitrobacterium detoxificans,0,0,0,0,0,0,0,,1,0,1,1,1,1,SC002,5,N
+C8_CEMG_metabat2_bin.98,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__;s__,0,0,0,1,0,0,0,,1,0,0,0,0,0,SC020,3,Y
+C9_CEMG_103,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Pasteurellaceae;g__Exercitatus;s__Exercitatus succinogenes,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC267,1,Y
+C9_CEMG_117_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2810;s__UBA2810 sp900317945,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC085,2,N
+C9_CEMG_120,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__Peptostreptococcus russellii,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC007,4,Y
+C9_CEMG_32,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Limosilactobacillus;s__Limosilactobacillus mucosae,0,1,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC031,3,N
+C9_CEMG_33,CEMG,p__Bacillota;c__Negativicutes;o__Veillonellales;f__Veillonellaceae;g__Veillonella;s__Veillonella sp938010505,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC037,2,Y
+C9_CEMG_34,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A soli,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC268,1,Y
+C9_CEMG_46_sub,CEMG,p__Bacillota;c__Negativicutes;o__Selenomonadales;f__Selenomonadaceae;g__Selenomonas_A;s__,0,0,0,1,0,0,0,,1,1,0,1,1,1,SC269,1,Y
+C9_CEMG_48,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__CAJOGH01;s__,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC027,3,Y
+C9_CEMG_49,CEMG,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Acidaminococcus;s__Acidaminococcus fermentans,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC028,3,N
+C9_CEMG_5,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides sp050908905,0,0,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC066,2,Y
+C9_CEMG_51,CEMG,p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Corynebacterium;s__,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,1,0,1,SC058,2,Y
+C9_CEMG_68,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Peptostreptococcaceae;g__Peptostreptococcus;s__,0,0,0,0,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC077,2,Y
+C9_CEMG_73,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus parasuis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC270,1,Y
+C9_CEMG_99,CEMG,p__Actinomycetota;c__Coriobacteriia;o__Coriobacteriales;f__Atopobiaceae;g__Olsenella_J;s__Olsenella_J intestinalis,0,0,0,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC001,7,N
+C9_CEMG_bin.002,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Xanthomonas_B;s__,0,0,0,1,0,0,0,,1,0,0,1,0,1,SC083,2,Y
+C9_CEMG_bin.007,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Streptococcaceae;g__Streptococcus;s__Streptococcus vicugnae,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC271,1,N
+C9_CEMG_bin.012_sub,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides_E;s__Bacteroides_E sp030151845,0,0,0,1,1,1,0,acetate:pta_ackA; propionate:succinate,0,0,0,0,0,0,SC025,3,Y
+C9_CEMG_bin.024,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Loigolactobacillus;s__Loigolactobacillus coryniformis,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC272,1,Y
+C9_CEMG_bin.047_sub,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter populi,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC273,1,Y
+C9_CEMG_bin.049,CEMG,p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas;s__Pseudomonas aeruginosa,0,0,0,0,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC274,1,Y
+C9_CEMG_bin.092_sub,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__FD2005;s__FD2005 sp017392525,1,1,0,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC275,1,Y
+C9_CEMG_bin.11,CEMG,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella bryantii,1,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC081,2,N
+C9_CEMG_bin.37,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia;s__Roseburia bovis,0,1,1,1,1,0,1,acetate:pta_ackA; butyrate:but,1,1,0,0,1,0,SC276,1,N
+C9_CEMG_bin.48,CEMG,p__Bacillota;c__Clostridia;o__Peptostreptococcales;f__Anaerovoracaceae;g__Allobaileyella;s__Allobaileyella intestinalis,0,0,0,0,0,0,0,,1,1,0,0,1,0,SC030,3,N
+C9_CEMG_bin.5,CEMG,p__Fusobacteriota;c__Fusobacteriia;o__Fusobacteriales;f__Fusobacteriaceae;g__Fusobacterium_C;s__Fusobacterium_C necrophorum,0,0,0,1,1,0,0,acetate:pta_ackA,1,1,0,0,1,0,SC074,2,N
+C9_CEMG_bin.85,CEMG,p__Bacillota;c__Bacilli;o__Lactobacillales;f__Lactobacillaceae;g__Lentilactobacillus;s__Lentilactobacillus buchneri,0,1,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC068,2,N
+C9_CEMG_bin.86,CEMG,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Butyrivibrio;s__Butyrivibrio fibrisolvens_C,1,1,1,1,1,0,0,acetate:pta_ackA,1,1,1,0,1,0,SC005,4,N
+C9_CEMG_bin.97,CEMG,p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pseudoclavibacter_A;s__Pseudoclavibacter_A caeni,0,0,0,0,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC026,3,Y
+C1_RF_21,RF,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC004,4,N
+C1_RF_91,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902800585,1,1,0,1,0,0,0,,0,0,0,0,0,0,SC112,1,N
+C1_RF_bin.012,RF,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC018,3,N
+C1_RF_bin.013,RF,p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__UBA1067;s__,0,1,1,1,0,0,0,,1,0,0,0,0,0,SC041,2,Y
+C2_RF_152,RF,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC004,4,N
+C2_RF_23,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__,0,1,1,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC138,1,Y
+C2_RF_26,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Enterocola;s__Enterocola sp900316125,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC139,1,N
+C2_RF_29,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC023,3,N
+C2_RF_83,RF,p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_F;g__Duodenibacillus;s__Duodenibacillus sp900315045,0,0,0,0,0,0,0,,0,0,0,1,0,1,SC140,1,N
+C2_RF_bin.27,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp946616285,0,1,1,1,0,0,0,,0,1,0,0,1,0,SC141,1,N
+C2_RF_bin.6,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__P3;g__Colimorpha;s__,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC142,1,Y
+C3_RF_171,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC023,3,N
+C3_RF_212,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__WCHB1-69;g__F23-D06;s__F23-D06 sp946413585,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC060,2,Y
+C3_RF_3,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__Colicola sp902785605,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC164,1,N
+C3_RF_53,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp900317925,0,0,1,1,0,0,0,,1,1,0,0,1,0,SC165,1,N
+C3_RF_56,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA3663;g__Liminaster;s__Liminaster sp905236195,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC166,1,Y
+C3_RF_bin.17,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318395,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC167,1,N
+C3_RF_bin.31,RF,p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__UBA1067;s__,0,1,1,1,0,0,0,,1,1,0,0,1,0,SC041,2,Y
+C3_RF_bin.39,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318795,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC061,2,N
+C4_RF_23_sub,RF,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC004,4,N
+C4_RF_37,RF,p__Verrucomicrobiota;c__Kiritimatiellia;o__RFP12;f__UBA1067;g__RUG572;s__,1,1,1,1,0,0,0,,1,1,0,0,1,0,SC193,1,Y
+C4_RF_bin.004,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900316645,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC023,3,N
+C5_RF_149,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__F082;g__Limimorpha;s__Limimorpha sp902769815,0,0,0,1,0,0,0,,0,1,0,0,1,0,SC203,1,Y
+C5_RF_157,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp902768985,0,1,0,1,0,0,0,,0,0,0,0,0,0,SC204,1,N
+C5_RF_8,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318555,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC076,2,N
+C5_RF_90,RF,p__Bacillota;c__Negativicutes;o__Acidaminococcales;f__Acidaminococcaceae;g__Succiniclasticum;s__Succiniclasticum sp900315925,0,0,0,0,0,0,0,,0,1,1,0,1,0,SC004,4,N
+C5_RF_bin.044_sub,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__WCHB1-69;g__F23-D06;s__,0,1,0,1,0,0,0,,0,0,0,0,0,0,SC060,2,Y
+C5_RF_bin.21,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp902761605,1,1,1,1,0,0,0,,0,0,0,0,0,0,SC205,1,N
+C7_RF_108,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Physcousia;s__Physcousia sp900320435,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC245,1,N
+C7_RF_109,RF,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC018,3,N
+C7_RF_116,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Paludibacteraceae;g__Colicola;s__Colicola sp017402895,0,0,1,1,0,0,0,,0,0,0,0,0,0,SC246,1,Y
+C7_RF_35,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__P3;g__Colimorpha;s__Colimorpha sp902783595,0,0,0,0,0,0,0,,0,1,0,0,1,0,SC247,1,N
+C7_RF_57,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__Cryptobacteroides sp002371115,0,1,0,1,0,0,0,,0,0,0,0,0,0,SC248,1,Y
+C7_RF_73_sub,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318625,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC082,2,N
+C7_RF_94,RF,p__Bacillota;c__Clostridia;o__Oscillospirales;f__Oscillospiraceae;g__Onthomonas;s__Onthomonas sp900314485,0,0,0,1,0,0,0,,0,0,1,0,1,0,SC249,1,N
+C7_RF_bin.017,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__,0,0,1,1,0,0,0,,0,0,0,0,0,0,SC250,1,Y
+C8_RF_0,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318555,1,1,1,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC076,2,N
+C8_RF_32,RF,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2804;s__UBA2804 sp900319705,0,0,0,1,1,0,0,acetate:pta_ackA,1,0,0,0,0,0,SC018,3,N
+C8_RF_7,RF,p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__CAG-791;s__,0,1,1,1,1,0,0,acetate:pta_ackA,0,1,0,0,1,0,SC266,1,Y
+C8_RF_bin.3,RF,p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA9783;g__UBA3222;s__,0,0,0,0,0,0,0,,0,0,0,0,0,0,SC084,2,Y
+C9_RF_39,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC277,1,Y
+C9_RF_64,RF,p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides sp900316555,0,0,0,1,0,0,0,,1,1,0,0,1,0,SC278,1,N
+C9_RF_68,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella sp900318625,0,0,0,1,0,0,0,,0,0,0,0,0,0,SC082,2,N
+C9_RF_bin.003,RF,p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__,0,1,1,1,0,0,0,,0,0,0,0,0,0,SC061,2,N
+C9_RF_bin.018,RF,p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA9783;g__UBA3222;s__,1,0,1,1,0,0,0,,0,0,0,0,0,0,SC084,2,Y
+C9_RF_bin.3,RF,p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Succinivibrionaceae;g__UBA2810;s__UBA2810 sp900317945,0,0,0,1,1,0,0,acetate:pta_ackA,0,0,0,0,0,0,SC085,2,N

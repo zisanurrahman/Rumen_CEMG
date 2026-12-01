@@ -1,0 +1,17 @@
+tier	n_genomes	class	n	pct	pct_novel_total
+All	412	Matched a published reference	172	41.75	58.3
+All	412	Novel, GTDB species named	171	41.50	58.3
+All	412	Novel, no GTDB species	59	14.32	58.3
+All	412	Novel, no GTDB genus	10	2.43	58.3
+Medium-quality	241	Matched a published reference	112	46.47	53.5
+Medium-quality	241	Novel, GTDB species named	93	38.59	53.5
+Medium-quality	241	Novel, no GTDB species	31	12.86	53.5
+Medium-quality	241	Novel, no GTDB genus	5	2.07	53.5
+High-quality	171	Matched a published reference	60	35.09	64.9
+High-quality	171	Novel, GTDB species named	78	45.61	64.9
+High-quality	171	Novel, no GTDB species	28	16.37	64.9
+High-quality	171	Novel, no GTDB genus	5	2.92	64.9
+Near-complete	142	Matched a published reference	44	30.99	69.0
+Near-complete	142	Novel, GTDB species named	71	50.00	69.0
+Near-complete	142	Novel, no GTDB species	23	16.20	69.0
+Near-complete	142	Novel, no GTDB genus	4	2.82	69.0

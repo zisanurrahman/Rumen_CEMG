@@ -1,0 +1,6 @@
+evidence	host_kind	n_vOTUs
+CRISPR	host genome (412 representatives)	236
+CRISPR	unbinned or other contig	129
+prophage	host genome (412 representatives)	41
+prophage	provirus contig	7
+iPHoP	genus-level prediction (score >= 90)	13031

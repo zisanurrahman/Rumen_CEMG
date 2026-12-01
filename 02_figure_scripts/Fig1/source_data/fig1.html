@@ -1,0 +1,104 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+  @page{size:1440px 784px;margin:0}
+  @media print{html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+  html,body{margin:0;padding:0;background:#fff}
+  body{width:1440px;height:784px;position:relative;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#222;font-size:15.5px;line-height:1.22;overflow:hidden}
+  .abs{position:absolute}
+  .box{position:absolute;border:1.6px solid #7a7a7a;border-radius:10px;background:#f4f4f4;overflow:hidden;box-sizing:border-box}
+  .hdr{color:#fff;font-weight:700;font-size:19px;text-align:center;padding:5px 0}
+  .ftr{color:#fff;font-size:16px;text-align:center;padding:5px 0;position:absolute;left:0;right:0;bottom:0}
+  .green{background:#1B9E77}.orange{background:#D95F02}
+  .body{position:absolute;left:0;right:0;top:36px;bottom:34px;display:flex;align-items:center}
+  .track{position:absolute;top:585px;height:160px;border:1.6px solid #7a7a7a;border-radius:10px;background:#f4f4f4;box-sizing:border-box;padding:8px 10px}
+  .track .t{font-weight:700;font-size:16.5px;display:flex;align-items:center;gap:8px;min-height:44px}
+  .track .d{text-align:center;font-size:15.5px;margin-top:4px}
+  .dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:middle}
+  .dots{position:absolute;right:9px;top:8px}
+  .dots .dot{margin-left:4px}
+  img{display:block}
+  .brace{font-size:130px;font-weight:200;color:#6a6a6a;line-height:1;position:absolute;font-family:"Helvetica Neue",Helvetica,sans-serif;transform:scaleX(0.45)}
+  sub{font-size:70%}
+</style></head><body>
+
+<!-- top row -->
+<div class="abs" style="left:395px;top:52px;width:220px;text-align:right;font-size:17px">Rumen digesta from<br>nine cannulated cows</div>
+<img class="abs" src="icons/cow.png" style="left:622px;top:2px;height:142px">
+<img class="abs" src="icons/chamber.png" style="left:848px;top:12px;height:135px">
+<div class="abs" style="left:1010px;top:40px;font-size:17px">Samples handled in<br>anaerobic chamber<br>(5% CO<sub>2</sub>, 5% H<sub>2</sub>, 90% N<sub>2</sub>)</div>
+
+<!-- arrows (svg overlay) -->
+<svg class="abs" style="left:0;top:0" width="1440" height="784">
+ <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+ <g stroke="#555" stroke-width="2" fill="none">
+  <path d="M700,150 V172 H330 V192" marker-end="url(#ah)"/>
+  <path d="M732,150 V172 H1110 V192" marker-end="url(#ah)"/>
+  <path d="M330,458 V478" marker-end="url(#ah)"/>
+  <path d="M1110,458 V478" marker-end="url(#ah)"/>
+  <path d="M178,548 V568" marker-end="url(#ah)"/>
+  <path d="M540,548 V568" marker-end="url(#ah)"/>
+  <path d="M902,548 V568" marker-end="url(#ah)"/>
+  <path d="M1264,548 V568" marker-end="url(#ah)"/>
+ </g>
+</svg>
+
+<!-- CEMG arm -->
+<div class="box" style="left:6px;top:195px;width:648px;height:262px">
+  <div class="hdr green">Culture enrichment (CEMG)</div>
+  <div class="body">
+    <div style="width:250px;text-align:center;padding:0 8px;font-size:15.5px">Samples serially diluted and plated onto ten agar media, incubated anaerobically at 37&nbsp;°C for 5&nbsp;days; all biomass harvested from each plate</div>
+    <img src="icons/petri.png" style="height:150px;margin:0 4px">
+    <div style="width:220px;text-align:center">
+      <div style="border:1.4px solid #8a8a8a;border-radius:8px;background:#ebebeb;padding:8px 8px;font-size:14.5px">BHI, CBA, FAA, GIFU, PEA, RM02, YCFAG, and M9 minimal medium with cellulose, xylan or inulin</div>
+      <div style="font-size:13.5px;margin-top:6px">+ second FAA culture from a different sampling time</div>
+    </div>
+  </div>
+  <div class="ftr green">11 plates per animal, 98 culture-enriched metagenomes (one GIFU library excluded)</div>
+</div>
+
+<!-- paired bracket -->
+<div class="brace" style="left:648px;top:225px">{</div>
+<div class="abs" style="left:678px;top:275px;width:84px;text-align:center;font-size:16px">paired,<br>same<br>animal<br>(n = 9)</div>
+<div class="brace" style="left:752px;top:225px">}</div>
+
+<!-- RF arm -->
+<div class="box" style="left:786px;top:195px;width:648px;height:262px">
+  <div class="hdr orange">Direct digesta (RF)</div>
+  <div class="body">
+    <img src="icons/tube.png" style="height:150px;margin:0 14px 0 30px">
+    <div style="flex:1;text-align:center;padding:0 14px;font-size:16px">One uncultured rumen sample per animal, no cultivation step<br><br>provides the <i>in situ</i> community reference</div>
+  </div>
+  <div class="ftr orange">one sample per animal, 9 direct metagenomes</div>
+</div>
+
+<!-- sequencing band -->
+<div class="box" style="left:6px;top:482px;width:1428px;height:66px;background:#e6e6e6;display:flex;align-items:center;justify-content:center">
+  <img src="icons/dna.png" style="height:56px;position:absolute;left:150px;top:4px">
+  <div style="text-align:center;font-size:16.5px">DNA extraction, library preparation, Illumina NovaSeq 6000 2&nbsp;×&nbsp;150&nbsp;bp paired-end sequencing;<br>adapter and quality trimming; host and dietary plant DNA removed</div>
+  <img src="icons/sequencer.png" style="height:56px;position:absolute;right:150px;top:4px">
+</div>
+
+<!-- tracks -->
+<div class="track" style="left:6px;width:346px">
+  <div class="dots"><span class="dot green"></span><span class="dot orange"></span></div>
+  <div class="t"><img src="icons/ic_reads.png" style="height:40px">Read-based profiling</div>
+  <div class="d">Reads classified against 10,879 public rumen genomes (Kraken2) and MetaPhlAn4; genus and species richness, read-classification rate; media panel selection (leave-one-cow-out)</div>
+</div>
+<div class="track" style="left:367px;width:346px">
+  <div class="dots"><span class="dot green"></span><span class="dot orange"></span></div>
+  <div class="t"><img src="icons/ic_catalogue.png" style="height:44px">Genome-resolved catalogue</div>
+  <div class="d">Per-animal assembly and binning; CheckM2 quality; dereplication at 95% ANI: 412&nbsp;genomes in 278 species-level clusters</div>
+</div>
+<div class="track" style="left:728px;width:346px">
+  <div class="dots"><span class="dot green"></span><span class="dot orange"></span></div>
+  <div class="t"><img src="icons/ic_function.png" style="height:42px">Genome-resolved function</div>
+  <div class="d">Gene, CAZyme and pathway annotation; fiber guilds, VFA routes, hydrogenase classes</div>
+</div>
+<div class="track" style="left:1089px;width:345px">
+  <div class="dots"><span class="dot green"></span><span class="dot orange"></span></div>
+  <div class="t"><img src="icons/ic_virome.png" style="height:44px">Virome and host linkage</div>
+  <div class="d">Viral contigs clustered into vOTUs (95% ANI, 85% coverage): 24,053&nbsp;vOTUs; CRISPR spacer and prophage links to bacterial host genomes</div>
+</div>
+
+<!-- legend -->
+<div class="abs" style="left:8px;top:758px;font-size:15.5px"><span class="dot green"></span>&nbsp; culture-enriched (CEMG) metagenomes &nbsp;&nbsp;&nbsp;&nbsp; <span class="dot orange"></span>&nbsp; direct-digesta (RF) metagenomes</div>
+</body></html>

@@ -1,0 +1,4 @@
+CEMG: bins 827, MAGs 721, HQ 406 (56.3% of MAGs), NC 328 (45.5%), median completeness of MAGs 94.5%
+RF: bins 71, MAGs 51, HQ 6 (11.8%), NC 2 (3.9%), median completeness of MAGs 72.3%
+MAGs per 100 M assembly read pairs (mean +/- sample SD over 9 cows): CEMG 52.7 +/- 8.0; RF 11.0 +/- 6.5; ratio 4.8x
+pooled read pairs per HQ MAG: CEMG 3.42 M; RF 82.29 M; ratio 24.1x

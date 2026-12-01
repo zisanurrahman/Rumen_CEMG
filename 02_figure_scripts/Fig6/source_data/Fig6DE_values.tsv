@@ -1,0 +1,13 @@
+panel	vfa	group	n_genomes	n_called	pct
+D	Acetate	All CEMG MAGs (n = 366)	366	235	64.2077
+D	Acetate	HQ, GUNC-filtered (n = 134)	134	114	85.0746
+E	Acetate	Route-based	134	114	85.0746
+E	Acetate	FBA-predicted	134	76	56.7164
+D	Propionate	All CEMG MAGs (n = 366)	366	35	9.5628
+D	Propionate	HQ, GUNC-filtered (n = 134)	134	17	12.6866
+E	Propionate	Route-based	134	17	12.6866
+E	Propionate	FBA-predicted	134	62	46.2687
+D	Butyrate	All CEMG MAGs (n = 366)	366	34	9.2896
+D	Butyrate	HQ, GUNC-filtered (n = 134)	134	16	11.9403
+E	Butyrate	Route-based	134	16	11.9403
+E	Butyrate	FBA-predicted	134	27	20.1493

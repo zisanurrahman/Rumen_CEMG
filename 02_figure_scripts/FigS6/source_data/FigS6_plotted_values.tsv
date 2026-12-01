@@ -1,0 +1,33 @@
+panel	category	origin	value
+A	Fibrolytic	CEMG	100
+A	Acetate	CEMG	235
+A	Partial WLP	CEMG	237
+A	Propionate	CEMG	35
+A	Butyrate	CEMG	34
+A	Hydrogenase	CEMG	192
+A	Fibrolytic	RF	27
+A	Acetate	RF	7
+A	Partial WLP	RF	9
+A	Propionate	RF	0
+A	Butyrate	RF	0
+A	Hydrogenase	RF	13
+B	Fibrolytic	CEMG	27.32
+B	Acetate	CEMG	64.21
+B	Partial WLP	CEMG	64.75
+B	Propionate	CEMG	9.56
+B	Butyrate	CEMG	9.29
+B	Hydrogenase	CEMG	52.46
+B	Fibrolytic	RF	58.7
+B	Acetate	RF	15.22
+B	Partial WLP	RF	19.57
+B	Propionate	RF	0
+B	Butyrate	RF	0
+B	Hydrogenase	RF	28.26
+C	Cellulose	CEMG	52
+C	Hemicellulose	CEMG	90
+C	Pectin	CEMG	49
+C	Starch	CEMG	261
+C	Cellulose	RF	10
+C	Hemicellulose	RF	23
+C	Pectin	RF	23
+C	Starch	RF	40

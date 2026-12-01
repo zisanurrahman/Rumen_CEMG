@@ -1,0 +1,241 @@
+guild	genus	medium	medium_order	mean_rel_abundance_pct	label
+Fibrolytic	Fibrobacter	M9_cellulose	1	0.00081075	
+Fibrolytic	Fibrobacter	M9_xylan	2	0.000817167	
+Fibrolytic	Fibrobacter	M9_inulin	3	0.000591394	
+Fibrolytic	Fibrobacter	CBA	4	0.000135071	
+Fibrolytic	Fibrobacter	PEA	5	3.89994e-05	
+Fibrolytic	Fibrobacter	FAA	6	0.000155609	
+Fibrolytic	Fibrobacter	BHI	7	0.00048845	
+Fibrolytic	Fibrobacter	YCFAG	8	0.000327193	
+Fibrolytic	Fibrobacter	GIFU	9	7.25369e-05	
+Fibrolytic	Fibrobacter	RM02	10	0.000646041	
+Fibrolytic	Ruminococcus	M9_cellulose	1	0.0135008	
+Fibrolytic	Ruminococcus	M9_xylan	2	0.0196304	
+Fibrolytic	Ruminococcus	M9_inulin	3	0.00945826	
+Fibrolytic	Ruminococcus	CBA	4	0.000688629	
+Fibrolytic	Ruminococcus	PEA	5	0.000107579	
+Fibrolytic	Ruminococcus	FAA	6	0.000743507	
+Fibrolytic	Ruminococcus	BHI	7	0.000607204	
+Fibrolytic	Ruminococcus	YCFAG	8	0.000278764	
+Fibrolytic	Ruminococcus	GIFU	9	0.000596131	
+Fibrolytic	Ruminococcus	RM02	10	0.000301266	
+Fibrolytic	Butyrivibrio	M9_cellulose	1	1.66815	1.7
+Fibrolytic	Butyrivibrio	M9_xylan	2	2.76211	3
+Fibrolytic	Butyrivibrio	M9_inulin	3	1.9099	1.9
+Fibrolytic	Butyrivibrio	CBA	4	1.05336	1.1
+Fibrolytic	Butyrivibrio	PEA	5	0.65755	0.7
+Fibrolytic	Butyrivibrio	FAA	6	0.664715	0.7
+Fibrolytic	Butyrivibrio	BHI	7	0.0642578	
+Fibrolytic	Butyrivibrio	YCFAG	8	0.0292046	
+Fibrolytic	Butyrivibrio	GIFU	9	0.00118912	
+Fibrolytic	Butyrivibrio	RM02	10	0.0819732	
+Fibrolytic	Pseudobutyrivibrio	M9_cellulose	1	17.7088	18
+Fibrolytic	Pseudobutyrivibrio	M9_xylan	2	20.1049	20
+Fibrolytic	Pseudobutyrivibrio	M9_inulin	3	22.5401	23
+Fibrolytic	Pseudobutyrivibrio	CBA	4	1.00228	1.0
+Fibrolytic	Pseudobutyrivibrio	PEA	5	5.20315	5
+Fibrolytic	Pseudobutyrivibrio	FAA	6	1.57425	1.6
+Fibrolytic	Pseudobutyrivibrio	BHI	7	1.06371	1.1
+Fibrolytic	Pseudobutyrivibrio	YCFAG	8	0.189854	
+Fibrolytic	Pseudobutyrivibrio	GIFU	9	0.0619324	
+Fibrolytic	Pseudobutyrivibrio	RM02	10	0.0561241	
+Fibrolytic	Ruminobacter	M9_cellulose	1	0.0725823	
+Fibrolytic	Ruminobacter	M9_xylan	2	0.0509145	
+Fibrolytic	Ruminobacter	M9_inulin	3	0.0587691	
+Fibrolytic	Ruminobacter	CBA	4	0.00140428	
+Fibrolytic	Ruminobacter	PEA	5	4.54831e-05	
+Fibrolytic	Ruminobacter	FAA	6	0.000379958	
+Fibrolytic	Ruminobacter	BHI	7	0.000650713	
+Fibrolytic	Ruminobacter	YCFAG	8	0.000471943	
+Fibrolytic	Ruminobacter	GIFU	9	7.31626e-05	
+Fibrolytic	Ruminobacter	RM02	10	0.000436646	
+Fibre-assoc/pectin	Prevotella	M9_cellulose	1	1.50083	1.5
+Fibre-assoc/pectin	Prevotella	M9_xylan	2	1.96736	2.0
+Fibre-assoc/pectin	Prevotella	M9_inulin	3	2.605	3
+Fibre-assoc/pectin	Prevotella	CBA	4	7.76305	8
+Fibre-assoc/pectin	Prevotella	PEA	5	0.11108	
+Fibre-assoc/pectin	Prevotella	FAA	6	3.1273	3
+Fibre-assoc/pectin	Prevotella	BHI	7	0.444975	
+Fibre-assoc/pectin	Prevotella	YCFAG	8	0.0933506	
+Fibre-assoc/pectin	Prevotella	GIFU	9	0.0607464	
+Fibre-assoc/pectin	Prevotella	RM02	10	0.045624	
+Fibre-assoc/pectin	Roseburia	M9_cellulose	1	28.1613	28
+Fibre-assoc/pectin	Roseburia	M9_xylan	2	10.9443	11
+Fibre-assoc/pectin	Roseburia	M9_inulin	3	10.8979	11
+Fibre-assoc/pectin	Roseburia	CBA	4	1.74049	1.7
+Fibre-assoc/pectin	Roseburia	PEA	5	12.033	12
+Fibre-assoc/pectin	Roseburia	FAA	6	0.0663022	
+Fibre-assoc/pectin	Roseburia	BHI	7	2.68089	3
+Fibre-assoc/pectin	Roseburia	YCFAG	8	0.0122952	
+Fibre-assoc/pectin	Roseburia	GIFU	9	0.00971537	
+Fibre-assoc/pectin	Roseburia	RM02	10	0.0116355	
+Fibre-assoc/pectin	Lachnospira	M9_cellulose	1	7.70078	8
+Fibre-assoc/pectin	Lachnospira	M9_xylan	2	5.06576	5
+Fibre-assoc/pectin	Lachnospira	M9_inulin	3	2.0019	2
+Fibre-assoc/pectin	Lachnospira	CBA	4	0.0580177	
+Fibre-assoc/pectin	Lachnospira	PEA	5	1.16096	1.2
+Fibre-assoc/pectin	Lachnospira	FAA	6	0.203454	
+Fibre-assoc/pectin	Lachnospira	BHI	7	0.55149	0.6
+Fibre-assoc/pectin	Lachnospira	YCFAG	8	1.30608	1.3
+Fibre-assoc/pectin	Lachnospira	GIFU	9	0.00045696	
+Fibre-assoc/pectin	Lachnospira	RM02	10	0.0484635	
+Fibre-assoc/pectin	Bacteroides	M9_cellulose	1	0.00346169	
+Fibre-assoc/pectin	Bacteroides	M9_xylan	2	0.00767243	
+Fibre-assoc/pectin	Bacteroides	M9_inulin	3	0.00621022	
+Fibre-assoc/pectin	Bacteroides	CBA	4	9.6853	10
+Fibre-assoc/pectin	Bacteroides	PEA	5	15.7866	16
+Fibre-assoc/pectin	Bacteroides	FAA	6	8.2804	8
+Fibre-assoc/pectin	Bacteroides	BHI	7	2.43532	2
+Fibre-assoc/pectin	Bacteroides	YCFAG	8	0.35336	
+Fibre-assoc/pectin	Bacteroides	GIFU	9	7.83386	8
+Fibre-assoc/pectin	Bacteroides	RM02	10	1.96218	2.0
+Amylo/saccharolytic	Streptococcus	M9_cellulose	1	5.08387	5
+Amylo/saccharolytic	Streptococcus	M9_xylan	2	5.38044	5
+Amylo/saccharolytic	Streptococcus	M9_inulin	3	6.57959	7
+Amylo/saccharolytic	Streptococcus	CBA	4	0.167953	
+Amylo/saccharolytic	Streptococcus	PEA	5	7.07589	7
+Amylo/saccharolytic	Streptococcus	FAA	6	0.471776	
+Amylo/saccharolytic	Streptococcus	BHI	7	5.20564	5
+Amylo/saccharolytic	Streptococcus	YCFAG	8	3.29942	3
+Amylo/saccharolytic	Streptococcus	GIFU	9	0.765615	0.8
+Amylo/saccharolytic	Streptococcus	RM02	10	0.435758	
+Amylo/saccharolytic	Selenomonas	M9_cellulose	1	14.8283	15
+Amylo/saccharolytic	Selenomonas	M9_xylan	2	10.1007	10
+Amylo/saccharolytic	Selenomonas	M9_inulin	3	9.3005	9
+Amylo/saccharolytic	Selenomonas	CBA	4	21.6313	22
+Amylo/saccharolytic	Selenomonas	PEA	5	0.264698	
+Amylo/saccharolytic	Selenomonas	FAA	6	14.1375	14
+Amylo/saccharolytic	Selenomonas	BHI	7	7.62505	8
+Amylo/saccharolytic	Selenomonas	YCFAG	8	0.156812	
+Amylo/saccharolytic	Selenomonas	GIFU	9	0.60459	0.6
+Amylo/saccharolytic	Selenomonas	RM02	10	0.00654983	
+Amylo/saccharolytic	Bifidobacterium	M9_cellulose	1	7.12796	7
+Amylo/saccharolytic	Bifidobacterium	M9_xylan	2	16.2767	16
+Amylo/saccharolytic	Bifidobacterium	M9_inulin	3	14.1053	14
+Amylo/saccharolytic	Bifidobacterium	CBA	4	0.0685908	
+Amylo/saccharolytic	Bifidobacterium	PEA	5	0.370252	
+Amylo/saccharolytic	Bifidobacterium	FAA	6	0.13451	
+Amylo/saccharolytic	Bifidobacterium	BHI	7	0.264897	
+Amylo/saccharolytic	Bifidobacterium	YCFAG	8	0.388666	
+Amylo/saccharolytic	Bifidobacterium	GIFU	9	0.0394447	
+Amylo/saccharolytic	Bifidobacterium	RM02	10	0.0268233	
+Amylo/saccharolytic	Sharpea	M9_cellulose	1	4.66474	5
+Amylo/saccharolytic	Sharpea	M9_xylan	2	15.0681	15
+Amylo/saccharolytic	Sharpea	M9_inulin	3	11.9714	12
+Amylo/saccharolytic	Sharpea	CBA	4	0.432128	
+Amylo/saccharolytic	Sharpea	PEA	5	1.98685	2.0
+Amylo/saccharolytic	Sharpea	FAA	6	0.101798	
+Amylo/saccharolytic	Sharpea	BHI	7	2.68889	3
+Amylo/saccharolytic	Sharpea	YCFAG	8	4.63287	5
+Amylo/saccharolytic	Sharpea	GIFU	9	0.000400507	
+Amylo/saccharolytic	Sharpea	RM02	10	0.0025598	
+Amylo/saccharolytic	Kandleria	M9_cellulose	1	0.111322	
+Amylo/saccharolytic	Kandleria	M9_xylan	2	0.353075	
+Amylo/saccharolytic	Kandleria	M9_inulin	3	0.184043	
+Amylo/saccharolytic	Kandleria	CBA	4	0.00116161	
+Amylo/saccharolytic	Kandleria	PEA	5	0.000859951	
+Amylo/saccharolytic	Kandleria	FAA	6	0.00784567	
+Amylo/saccharolytic	Kandleria	BHI	7	0.00115832	
+Amylo/saccharolytic	Kandleria	YCFAG	8	0.00946142	
+Amylo/saccharolytic	Kandleria	GIFU	9	0.00089132	
+Amylo/saccharolytic	Kandleria	RM02	10	0.000580953	
+Proteolytic/amino-acid	Acidaminococcus	M9_cellulose	1	0.00243956	
+Proteolytic/amino-acid	Acidaminococcus	M9_xylan	2	0.0026615	
+Proteolytic/amino-acid	Acidaminococcus	M9_inulin	3	0.00383388	
+Proteolytic/amino-acid	Acidaminococcus	CBA	4	1.38159	1.4
+Proteolytic/amino-acid	Acidaminococcus	PEA	5	1.30088e-05	
+Proteolytic/amino-acid	Acidaminococcus	FAA	6	0.208908	
+Proteolytic/amino-acid	Acidaminococcus	BHI	7	0.000166495	
+Proteolytic/amino-acid	Acidaminococcus	YCFAG	8	5.31914e-05	
+Proteolytic/amino-acid	Acidaminococcus	GIFU	9	0.000145774	
+Proteolytic/amino-acid	Acidaminococcus	RM02	10	0.00222337	
+Proteolytic/amino-acid	Anaerovibrio	M9_cellulose	1	0.0181487	
+Proteolytic/amino-acid	Anaerovibrio	M9_xylan	2	0.0382648	
+Proteolytic/amino-acid	Anaerovibrio	M9_inulin	3	0.0240011	
+Proteolytic/amino-acid	Anaerovibrio	CBA	4	10.0948	10
+Proteolytic/amino-acid	Anaerovibrio	PEA	5	0.000669722	
+Proteolytic/amino-acid	Anaerovibrio	FAA	6	8.61596	9
+Proteolytic/amino-acid	Anaerovibrio	BHI	7	0.275132	
+Proteolytic/amino-acid	Anaerovibrio	YCFAG	8	0.330849	
+Proteolytic/amino-acid	Anaerovibrio	GIFU	9	0.000283577	
+Proteolytic/amino-acid	Anaerovibrio	RM02	10	0.000269238	
+Proteolytic/amino-acid	Pyramidobacter	M9_cellulose	1	0.000998743	
+Proteolytic/amino-acid	Pyramidobacter	M9_xylan	2	0.00215157	
+Proteolytic/amino-acid	Pyramidobacter	M9_inulin	3	0.0023706	
+Proteolytic/amino-acid	Pyramidobacter	CBA	4	6.534	7
+Proteolytic/amino-acid	Pyramidobacter	PEA	5	3.48031e-05	
+Proteolytic/amino-acid	Pyramidobacter	FAA	6	1.13003	1.1
+Proteolytic/amino-acid	Pyramidobacter	BHI	7	0.0106365	
+Proteolytic/amino-acid	Pyramidobacter	YCFAG	8	0.000138923	
+Proteolytic/amino-acid	Pyramidobacter	GIFU	9	0.0129811	
+Proteolytic/amino-acid	Pyramidobacter	RM02	10	0.0178467	
+Proteolytic/amino-acid	Peptostreptococcus	M9_cellulose	1	9.43375e-05	
+Proteolytic/amino-acid	Peptostreptococcus	M9_xylan	2	0.000147476	
+Proteolytic/amino-acid	Peptostreptococcus	M9_inulin	3	0.000137933	
+Proteolytic/amino-acid	Peptostreptococcus	CBA	4	0.199774	
+Proteolytic/amino-acid	Peptostreptococcus	PEA	5	1.18958	1.2
+Proteolytic/amino-acid	Peptostreptococcus	FAA	6	0.124048	
+Proteolytic/amino-acid	Peptostreptococcus	BHI	7	0.534565	0.5
+Proteolytic/amino-acid	Peptostreptococcus	YCFAG	8	0.0507073	
+Proteolytic/amino-acid	Peptostreptococcus	GIFU	9	0.136306	
+Proteolytic/amino-acid	Peptostreptococcus	RM02	10	0.00868722	
+Proteolytic/amino-acid	Fusobacterium	M9_cellulose	1	0.00180835	
+Proteolytic/amino-acid	Fusobacterium	M9_xylan	2	0.00341592	
+Proteolytic/amino-acid	Fusobacterium	M9_inulin	3	0.00169416	
+Proteolytic/amino-acid	Fusobacterium	CBA	4	3.2089	3
+Proteolytic/amino-acid	Fusobacterium	PEA	5	4.38453	4
+Proteolytic/amino-acid	Fusobacterium	FAA	6	2.44654	2
+Proteolytic/amino-acid	Fusobacterium	BHI	7	1.80316	1.8
+Proteolytic/amino-acid	Fusobacterium	YCFAG	8	0.972299	1.0
+Proteolytic/amino-acid	Fusobacterium	GIFU	9	2.23839	2
+Proteolytic/amino-acid	Fusobacterium	RM02	10	0.407088	
+Proteolytic/amino-acid	Clostridium	M9_cellulose	1	0.236409	
+Proteolytic/amino-acid	Clostridium	M9_xylan	2	0.143573	
+Proteolytic/amino-acid	Clostridium	M9_inulin	3	0.979496	1.0
+Proteolytic/amino-acid	Clostridium	CBA	4	3.5472	4
+Proteolytic/amino-acid	Clostridium	PEA	5	0.0146019	
+Proteolytic/amino-acid	Clostridium	FAA	6	1.59417	1.6
+Proteolytic/amino-acid	Clostridium	BHI	7	2.14866	2
+Proteolytic/amino-acid	Clostridium	YCFAG	8	0.389648	
+Proteolytic/amino-acid	Clostridium	GIFU	9	0.261539	
+Proteolytic/amino-acid	Clostridium	RM02	10	0.0484242	
+Lactate/propionate	Megasphaera	M9_cellulose	1	0.00529506	
+Lactate/propionate	Megasphaera	M9_xylan	2	0.00195141	
+Lactate/propionate	Megasphaera	M9_inulin	3	0.00740832	
+Lactate/propionate	Megasphaera	CBA	4	0.0918664	
+Lactate/propionate	Megasphaera	PEA	5	8.24695e-05	
+Lactate/propionate	Megasphaera	FAA	6	0.0256968	
+Lactate/propionate	Megasphaera	BHI	7	0.00111364	
+Lactate/propionate	Megasphaera	YCFAG	8	0.000248811	
+Lactate/propionate	Megasphaera	GIFU	9	0.00115881	
+Lactate/propionate	Megasphaera	RM02	10	0.000678219	
+Lactate/propionate	Veillonella	M9_cellulose	1	0.000857347	
+Lactate/propionate	Veillonella	M9_xylan	2	0.00125428	
+Lactate/propionate	Veillonella	M9_inulin	3	0.00071542	
+Lactate/propionate	Veillonella	CBA	4	0.221628	
+Lactate/propionate	Veillonella	PEA	5	1.83809e-05	
+Lactate/propionate	Veillonella	FAA	6	0.71791	0.7
+Lactate/propionate	Veillonella	BHI	7	0.000119555	
+Lactate/propionate	Veillonella	YCFAG	8	0.012867	
+Lactate/propionate	Veillonella	GIFU	9	0.0993257	
+Lactate/propionate	Veillonella	RM02	10	0.00278699	
+Lactate/propionate	Succiniclasticum	M9_cellulose	1	0.00828807	
+Lactate/propionate	Succiniclasticum	M9_xylan	2	0.00334585	
+Lactate/propionate	Succiniclasticum	M9_inulin	3	0.0122004	
+Lactate/propionate	Succiniclasticum	CBA	4	0.217586	
+Lactate/propionate	Succiniclasticum	PEA	5	0.000544428	
+Lactate/propionate	Succiniclasticum	FAA	6	0.133544	
+Lactate/propionate	Succiniclasticum	BHI	7	0.00100588	
+Lactate/propionate	Succiniclasticum	YCFAG	8	0.00120759	
+Lactate/propionate	Succiniclasticum	GIFU	9	0.00240574	
+Lactate/propionate	Succiniclasticum	RM02	10	0.000844285	
+Lactate/propionate	Succinivibrio	M9_cellulose	1	0.0736161	
+Lactate/propionate	Succinivibrio	M9_xylan	2	0.0313002	
+Lactate/propionate	Succinivibrio	M9_inulin	3	0.0735795	
+Lactate/propionate	Succinivibrio	CBA	4	0.0109892	
+Lactate/propionate	Succinivibrio	PEA	5	0.0207132	
+Lactate/propionate	Succinivibrio	FAA	6	0.0205854	
+Lactate/propionate	Succinivibrio	BHI	7	0.00375591	
+Lactate/propionate	Succinivibrio	YCFAG	8	0.293105	
+Lactate/propionate	Succinivibrio	GIFU	9	0.000312058	
+Lactate/propionate	Succinivibrio	RM02	10	0.0588468	

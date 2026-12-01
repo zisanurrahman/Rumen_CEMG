@@ -1,0 +1,18 @@
+panel	statistic	value
+A	total_vOTUs	24053
+B	median_CEMG	3014
+B	median_RF	5575
+B	CEMG_gt_RF_cows	4
+B	exact_two_sided_p	0.164062
+B	n_nonzero_pairs	9
+D	median_CEMG	211.0
+D	median_RF	376
+D	CEMG_gt_RF_cows	2
+D	exact_two_sided_p	0.019531
+D	n_nonzero_pairs	9
+C	pearson_r_CEMG	0.0933
+C	pearson_p_CEMG	0.8113
+C	pearson_r_RF	-0.3476
+C	pearson_p_RF	0.3593
+F	CEMG_n_virulent_temperate	257 110 147
+F	RF_n_virulent_temperate	76 37 39
